@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agricultural Engineering Paper 1: Theory Notes</title>
+<link rel="stylesheet" href="notes.css"></head><body>
+<div class="top"><h1>Agricultural Engineering Paper 1: theory notes</h1>
+<p>Soil and water engineering. Detailed theory in simple English, unit by unit. Bihar Agriculture Assistant Director, Advertisement 17 of 2026. <a href="index.html">Back to the main page</a> · <a href="paper1.html">Short notes with worked examples</a></p></div>
+<main>
+
+<div class="what"><b>How to use these notes.</b> This page explains the theory behind each unit of Paper 1: what each idea means, why it works, the formulas with their symbols spelt out, and the typical numbers that questions use. Read it together with the <a href="paper1.html">short notes</a>, which hold the worked numerical examples and practice questions. Each unit starts with one line saying what it does, and ends with the ICAR source I read for it.</div>
+
+<div class="tip"><b>Where this comes from.</b> I read the Indian Council of Agricultural Research (ICAR) e-course books for the B.Tech. Agricultural Engineering degree, which are published on the ICAR e-course portal (<a href="https://ecourses.icar.gov.in">ecourses.icar.gov.in</a>) and the ICAR e-book list (<a href="https://ebook.icar.org.in/index.php/bookprocess/ugengg_list">ebook.icar.org.in</a>). I read the full books for Irrigation Engineering, Soil Mechanics and Drainage Engineering, and only the lesson lists for the others, and I filled the rest from standard textbooks. I wrote everything in my own words; I did not copy from the books. Typical values differ a little between books, so when two numbers disagree, trust the one in the book your coaching or college uses, and tell me if you want a figure changed.</div>
+
+<p class="toc"><b>Units:</b>
+<a href="#fluid">1 Fluid mechanics</a><a href="#soil">2 Soil engineering</a><a href="#irr">3 Irrigation</a><a href="#drain">4 Drainage, land and problem soils</a><a href="#gw">5 Groundwater and wells</a><a href="#survey">6 Surveying</a><a href="#struct">7 Strength of materials</a><a href="#hydro">8 Hydrology</a><a href="#cons">9 Soil and water conservation</a><a href="#dry">10 Dry-land farming</a></p>
+
+<h2 id="fluid">1. Fluid mechanics and hydraulic machines</h2>
+<div class="what"><b>What it does:</b> explains how liquids behave at rest and in motion, so you can size pipes, measure flow and choose pumps.</div>
+
+<h3>1.1 Properties of a fluid</h3>
+<ul>
+<li>A <b>fluid</b> is a substance that keeps changing shape for as long as a shear force acts on it. Liquids and gases are fluids. A liquid has a fixed volume and a free surface; a gas fills its container.</li>
+<li><b>Density</b> = mass ÷ volume. <b>Specific weight</b> = weight ÷ volume = density × gravity. Water: density 1000 kilograms per cubic metre, specific weight 9810 newtons per cubic metre. <b>Specific gravity</b> = density of the liquid ÷ density of water.</li>
+<li><b>Viscosity</b> is the internal friction of a fluid. Newton's law of viscosity: shear stress = viscosity × velocity gradient. A fluid that follows this law is a <b>Newtonian fluid</b> (water, air, thin oils). Viscosity of a liquid falls when heated; viscosity of a gas rises when heated. Kinematic viscosity = dynamic viscosity ÷ density.</li>
+<li><b>Surface tension</b> is the pull at a liquid surface that makes drops round and makes liquid rise in a thin tube (capillary rise, height = 2 × surface tension × cos angle ÷ (specific weight × radius)). <b>Vapour pressure</b> is the pressure at which a liquid boils at a given temperature; if the pressure in a pump falls to it, bubbles form (cavitation). <b>Compressibility</b> is the change of volume with pressure; liquids are treated as incompressible.</li>
+</ul>
+
+<h3>1.2 Pressure and its measurement</h3>
+<ul>
+<li><b>Pressure</b> = force ÷ area. In a liquid at rest, pressure at depth h = specific weight × h, and it acts equally in all directions at a point. <b>Pascal's law:</b> pressure applied to a confined liquid is passed on equally in all directions. A hydraulic press and a tractor hydraulic lift work on this law.</li>
+<li><b>Absolute pressure</b> = gauge pressure + atmospheric pressure. <b>Vacuum pressure</b> is the amount below atmospheric. Standard atmosphere = 101.3 kilopascals = 10.33 metres of water = 760 millimetres of mercury.</li>
+<li><b>Instruments:</b> a <i>piezometer</i> is an open tube for small positive pressures. A <i>U-tube manometer</i> uses a heavy liquid such as mercury for larger pressures. A <i>differential manometer</i> reads the difference between two points. A <i>Bourdon gauge</i> is a curved metal tube that straightens with pressure.</li>
+</ul>
+
+<h3>1.3 Force on a submerged surface; buoyancy</h3>
+<ul>
+<li>Force on a plane surface under liquid = specific weight × area × depth of its centre of area. The force acts at the <b>centre of pressure</b>, which is always below the centre of area: depth of centre of pressure = depth of centre of area + (moment of inertia about the centre line ÷ (area × depth of centre of area)).</li>
+<li><b>Archimedes' principle:</b> a body in a liquid feels an upward force equal to the weight of the liquid it pushes aside. A body <b>floats</b> if its weight is less than that of the displaced liquid at full submersion.</li>
+<li><b>Stability of a floating body:</b> the <i>centre of buoyancy</i> is the centre of the displaced liquid. The <i>metacentre</i> is the point where the line of buoyancy force cuts the body's centre line after a small tilt. The body is stable if the metacentre is above the centre of gravity (positive metacentric height), neutral if they coincide, and unstable if the metacentre is below.</li>
+</ul>
+
+<h3>1.4 Fluid in motion</h3>
+<ul>
+<li><b>Steady flow</b>: velocity at a point does not change with time. <b>Uniform flow</b>: velocity does not change along the path. <b>Laminar flow</b>: smooth layers. <b>Turbulent flow</b>: mixing eddies. A <b>streamline</b> is a line whose tangent is the velocity direction at every point. A <b>flow net</b> is a grid of streamlines and equipotential lines used for seepage and flow problems.</li>
+<li><b>Continuity equation</b> (mass is not lost): area × velocity is the same at every section of a pipe for an incompressible fluid. Narrow section means high velocity.</li>
+<li><b>Bernoulli's equation</b> (energy is not lost, for steady, frictionless, incompressible flow along a streamline): pressure head + velocity head + elevation head = constant. That is, p ÷ specific weight + velocity² ÷ (2 × gravity) + height = constant. For real flow, add a head loss term between two sections.</li>
+<li><b>Hydraulic grade line</b> = pressure head + height. <b>Energy grade line</b> = hydraulic grade line + velocity head. The energy line always falls along the flow because of friction.</li>
+</ul>
+
+<h3>1.5 Flow measurement based on Bernoulli</h3>
+<table><tr><th>Device</th><th>Idea</th><th>Discharge</th></tr>
+<tr><td>Venturimeter</td><td>A pipe narrows to a throat and then widens slowly. The pressure drop between the inlet and throat gives the flow. Very small energy loss.</td><td>Q = Cd × a1 × a2 × √(2 g h) ÷ √(a1² − a2²). Cd is 0.96 to 0.98.</td></tr>
+<tr><td>Orifice meter</td><td>A thin plate with a hole in the pipe; cheaper but loses more energy.</td><td>Same form as above; Cd about 0.6 to 0.65.</td></tr>
+<tr><td>Pitot tube</td><td>Measures the stagnation (total) pressure at a point; velocity = √(2 g h).</td><td>Point velocity only.</td></tr>
+<tr><td>Orifice (tank)</td><td>Jet leaving a small hole under head h.</td><td>Q = Cd × a × √(2 g h). Cd about 0.6; jet narrows to the <i>vena contracta</i> with coefficient of contraction about 0.64.</td></tr>
+<tr><td>Siphon</td><td>A bent pipe that moves liquid over a high point once it is primed; the highest point must stay within about 7 metres of water above the supply level, or the liquid boils (vapour lock).</td><td>Velocity = √(2 g × head difference between the two surfaces) for a frictionless siphon.</td></tr></table>
+<p>Symbols: Q is discharge; a1, a2 are areas at inlet and throat; g is gravity; h is the pressure head difference; Cd is the coefficient of discharge, which allows for losses.</p>
+
+<h3>1.6 Flow in pipes</h3>
+<ul>
+<li><b>Reynolds number</b> = (density × velocity × diameter) ÷ dynamic viscosity. It is the ratio of inertia forces to viscous forces. In pipes, flow is laminar below about 2000, turbulent above about 4000, and unsteady in between.</li>
+<li><b>Laminar flow:</b> velocity is a parabola; the average velocity is half the centre velocity. <b>Hagen-Poiseuille equation:</b> head loss = 32 × viscosity × length × average velocity ÷ (specific weight × diameter²). Friction factor f = 64 ÷ Reynolds number.</li>
+<li><b>Darcy-Weisbach equation</b> (any flow): head loss = f × (length ÷ diameter) × velocity² ÷ (2 × gravity). In turbulent flow, f depends on Reynolds number and on <i>relative roughness</i> (pipe roughness ÷ diameter); the Moody chart shows this.</li>
+<li><b>Empirical formulas</b> for water: Hazen-Williams (coefficient C: about 150 for plastic, 130 for new steel, 100 for old steel or concrete), Manning's (used for open channels and large pipes), and Scobey's (for sprinkler lateral pipes).</li>
+<li><b>Minor losses</b> (at bends, valves, entries, sudden changes) = loss coefficient × velocity² ÷ (2 × gravity). Sudden enlargement: loss = (V1 − V2)² ÷ (2 g). Entrance loss is about 0.5 times the velocity head; exit loss is 1.0 times.</li>
+<li><b>Pipes in series</b> add their losses; <b>pipes in parallel</b> share the flow and have the same head loss.</li>
+</ul>
+
+<h3>1.7 Dimensional analysis and models</h3>
+<ul>
+<li>Every physical quantity is built from basic dimensions: mass (M), length (L), time (T). A formula must have equal dimensions on both sides (<b>dimensional homogeneity</b>).</li>
+<li><b>Buckingham pi theorem:</b> if a problem has n variables and m basic dimensions, it can be written with (n − m) dimensionless groups. <b>Similitude:</b> a model behaves like the real thing when the same dimensionless numbers match. Reynolds number is used where viscosity dominates (pipe flow); Froude number = velocity ÷ √(gravity × length), used for open channels and spillways.</li>
+</ul>
+
+<h3>1.8 Hydraulic machines: pumps</h3>
+<ul>
+<li>A <b>pump</b> adds energy to a liquid. <b>Centrifugal pump:</b> a spinning impeller throws liquid outwards, the casing turns speed into pressure. It must be <i>primed</i> (filled with liquid) before it starts. Used for large flow at moderate head.</li>
+<li><b>Reciprocating pump:</b> a piston pushes liquid in strokes; high head, small flow. <b>Turbine pump</b> and <b>submersible pump</b> are for deep wells. <b>Jet pump</b> uses a fast jet to lift water. <b>Hydraulic ram</b> uses the sudden stop of flowing water to lift a small part of it to a height, with no external power.</li>
+<li><b>Power:</b> water power = specific weight × discharge × total head. Brake power = water power ÷ pump efficiency. <b>Total head</b> = static lift (suction lift + delivery lift) + friction and minor losses.</li>
+<li><b>Net positive suction head:</b> the pressure margin above vapour pressure at the pump inlet. If the available margin is less than the pump needs, <b>cavitation</b> occurs: bubbles form and collapse, causing noise, vibration and pitting of the impeller. Practical suction lift is limited to about 6 to 7 metres at sea level.</li>
+<li><b>Affinity laws</b> for the same pump: discharge is proportional to speed; head to speed squared; power to speed cubed.</li>
+</ul>
+<p class="note"><b>Source read:</b> ICAR e-course, <i>Fluid Mechanics</i> (26 lessons: properties, pressure, Pascal's law, buoyancy, kinematics, continuity, Bernoulli, pipe flow, head loss, dimensional analysis, fluid machinery). I read the lesson list; the explanations above are mine from standard textbooks.</p>
+
+<h2 id="soil">2. Soil engineering</h2>
+<div class="what"><b>What it does:</b> explains what soil is made of, how strong it is, how water moves in it and how it settles, so you can judge slopes, dams, channel banks and foundations.</div>
+
+<h3>2.1 Three phases and the basic ratios</h3>
+<ul>
+<li>Soil has solid grains, water and air. Draw a block with three parts: air at the top, water in the middle, solids at the bottom (the <b>phase diagram</b>).</li>
+<li><b>Void ratio (e)</b> = volume of voids ÷ volume of solids; it has no upper limit. <b>Porosity (n)</b> = volume of voids ÷ total volume = e ÷ (1 + e). <b>Water content (w)</b> = weight of water ÷ weight of solids. <b>Degree of saturation (S)</b> = volume of water ÷ volume of voids (dry soil is 0, saturated soil is 1). The key link: e × S = specific gravity of solids × w.</li>
+<li><b>Specific gravity of solids (Gs)</b> is usually 2.65 to 2.80 (clean sand about 2.65).</li>
+<li><b>Unit weights</b> (γw is the unit weight of water): bulk = (Gs + S e) ÷ (1 + e) × γw; dry = Gs × γw ÷ (1 + e), also = bulk ÷ (1 + w); saturated = (Gs + e) ÷ (1 + e) × γw; submerged (buoyant) = (Gs − 1) ÷ (1 + e) × γw. The order is: dry &lt; bulk &lt; saturated, and submerged is the smallest of all.</li>
+<li><b>Relative density</b> for sands = (maximum void ratio − natural void ratio) ÷ (maximum − minimum void ratio). Very loose is below 15 percent; very dense is above 85 percent.</li>
+</ul>
+
+<h3>2.2 Index properties and classification</h3>
+<ul>
+<li><b>Atterberg limits</b> mark the water contents at which a fine soil changes state: <i>shrinkage limit</i> (solid to semi-solid), <i>plastic limit</i> (semi-solid to plastic), <i>liquid limit</i> (plastic to liquid). <b>Plasticity index</b> = liquid limit − plastic limit. Plasticity is low below 7, medium 7 to 17, high above 17. <b>Liquidity index</b> = (natural water content − plastic limit) ÷ plasticity index. <b>Consistency index</b> = (liquid limit − natural water content) ÷ plasticity index.</li>
+<li><b>Grain size:</b> sieve analysis for coarse soil, hydrometer or pipette (based on Stokes' law of settling) for fine soil. <b>Uniformity coefficient</b> = D60 ÷ D10. <b>Curvature coefficient</b> = D30² ÷ (D10 × D60). (D10 means the size below which 10 percent of the soil is finer.) A well-graded gravel has uniformity above 4 and curvature between 1 and 3; for sand, uniformity above 6.</li>
+<li><b>Indian Standard classification:</b> boulder above 300 millimetres; cobble 80 to 300; gravel 4.75 to 80; sand 0.075 to 4.75; silt 0.002 to 0.075; clay below 0.002 millimetre. A soil is "coarse-grained" if more than half is bigger than 0.075 millimetre. Fine soils are grouped by liquid limit: low plasticity below 35 percent, intermediate 35 to 50, high above 50, and then by the <b>A-line</b> on the plasticity chart into clay (C, above the line) or silt (M, below). Example: liquid limit 45 and plasticity index 25 is "CI" (clay of intermediate plasticity).</li>
+<li><b>Sensitivity</b> of clay = undisturbed strength ÷ remoulded strength. <b>Activity</b> = plasticity index ÷ percentage of clay-size particles.</li>
+</ul>
+
+<h3>2.3 Shear strength</h3>
+<ul>
+<li><b>Shear strength</b> is the largest shear stress soil can carry before it slides along a plane. It decides slope stability, bearing capacity and earth pressure.</li>
+<li><b>Coulomb's law:</b> strength = cohesion + normal stress × tan(angle of internal friction). In effective terms: strength = c′ + (σ − pore water pressure) × tan φ′. Sand has no cohesion (c = 0). Saturated clay tested quickly (undrained) behaves with φ = 0 and strength = cohesion = half the unconfined compressive strength.</li>
+<li><b>Mohr circle</b> shows stress on every plane. Failure occurs when the circle touches the strength line. The failure plane makes an angle of 45° + φ ÷ 2 with the plane of the larger principal stress.</li>
+<li><b>Tests:</b> direct shear box (simple, for sands and quick checks), unconfined compression (clay only), triaxial test (best control of drainage: unconsolidated undrained, consolidated undrained, consolidated drained), and vane shear (soft clay in the field). <b>Effective stress</b> = total stress − pore water pressure (Terzaghi); only effective stress controls strength and settlement.</li>
+</ul>
+
+<h3>2.3a Compaction</h3>
+<ul>
+<li><b>Compaction</b> is packing soil closer by mechanical energy, which removes air. It raises strength and lowers settlement and permeability.</li>
+<li>In the <b>Proctor test</b>, soil at different water contents is compacted in a mould; the peak of the dry unit weight against water content curve gives the <b>maximum dry unit weight</b> at the <b>optimum moisture content</b>. Standard Proctor: 944 cubic centimetre mould, 3 layers, 25 blows each, 2.5 kilogram hammer falling 30 centimetres. Modified Proctor: 5 layers, 4.5 kilogram hammer, 45 centimetre fall, giving a higher dry unit weight and a lower optimum moisture. Typical maximum dry unit weight is 16 to 20 kilonewtons per cubic metre; optimum moisture 10 to 20 percent.</li>
+<li>Dry of optimum, soil is stiff and flocculated; wet of optimum, soil is softer and dispersed. Field compaction is usually specified as 90 to 95 percent of the laboratory value. Rollers: smooth wheel, sheepsfoot (clays), pneumatic tyred, vibratory (sands). <b>Zero air voids line</b> is the curve for full saturation; the compaction curve can never cross it.</li>
+</ul>
+
+<h3>2.4 Permeability and seepage</h3>
+<ul>
+<li><b>Darcy's law:</b> velocity = permeability × hydraulic gradient. Discharge = permeability × area × (head difference ÷ length). Hydraulic gradient = head loss ÷ length. It holds for laminar flow. The <b>seepage velocity</b> (true velocity in the pores) = Darcy velocity ÷ porosity.</li>
+<li><b>Typical permeability</b> (millimetres per hour as in the irrigation book): sand 50, sandy loam 25, loam 12, clay loam 8. In soil mechanics: clean gravel above 1 centimetre per second; sands 10⁻² to 10⁻³; silts 10⁻⁴ to 10⁻⁶; clays below 10⁻⁷ centimetre per second.</li>
+<li><b>Tests:</b> constant-head test for sands; falling-head test for silts and clays: k = 2.303 × (a × L ÷ (A × t)) × log₁₀(h1 ÷ h2), where a is the standpipe area, A the specimen area, L its length and t the time.</li>
+<li><b>Layered soil:</b> flow parallel to layers gives an average dominated by the most permeable layer; flow across layers gives an average dominated by the least permeable layer.</li>
+<li><b>Flow net</b> (streamlines + equipotential lines): discharge = permeability × head × (flow channels ÷ equipotential drops).</li>
+<li><b>Quick condition and piping:</b> when the upward hydraulic gradient equals the <b>critical gradient</b> = submerged unit weight ÷ unit weight of water (about 1.0), effective stress becomes zero and sand "boils". The safety factor against piping = critical gradient ÷ exit gradient; designers keep it at 5 to 6 or more under dams.</li>
+</ul>
+
+<h3>2.5 Consolidation</h3>
+<ul>
+<li><b>Consolidation</b> is the slow squeezing out of water from a saturated clay under load, which makes it settle. Total settlement = immediate + primary consolidation + secondary (creep).</li>
+<li><b>Terzaghi's one-dimensional theory:</b> the load is first carried by water pressure; as water drains, the load moves to the grains. <b>Coefficient of consolidation</b> = permeability ÷ (unit weight of water × coefficient of volume compressibility). <b>Time factor</b> = coefficient of consolidation × time ÷ (drainage path)². The drainage path is the full thickness for one-way drainage and half the thickness for two-way drainage. Degree of consolidation is 50 percent at time factor 0.197 and 90 percent at 0.848.</li>
+<li>Settlement of a normally consolidated clay layer = (compression index × thickness ÷ (1 + initial void ratio)) × log₁₀((initial stress + added stress) ÷ initial stress). Doubling the thickness increases the time four times for the same drainage.</li>
+</ul>
+
+<h3>2.6 Earth pressure</h3>
+<ul>
+<li>A wall holding soil feels sideways pressure. <b>Active pressure</b> (wall moves away; soil is at its weakest) is the smallest. <b>Passive pressure</b> (wall pushes into soil) is the largest. <b>At-rest pressure</b> (wall cannot move) is in between. Order of coefficients: passive &gt; at rest &gt; active.</li>
+<li><b>Rankine's theory</b> (smooth vertical wall, level dry cohesionless backfill): active coefficient Ka = (1 − sin φ) ÷ (1 + sin φ); passive Kp = (1 + sin φ) ÷ (1 − sin φ) = 1 ÷ Ka; at rest K0 = 1 − sin φ (Jaky). For φ = 30°: Ka = 1/3, Kp = 3, K0 = 0.5.</li>
+<li>Pressure at depth z = coefficient × unit weight × z. Total force per metre of wall = ½ × coefficient × unit weight × H², acting at H ÷ 3 above the base. A uniform surcharge q adds a rectangle: pressure Ka × q, force Ka × q × H acting at H ÷ 2.</li>
+<li><b>Water table:</b> use submerged unit weight below the water table and add full water pressure; the resultant moves up.</li>
+<li><b>Cohesive backfill:</b> the top of the wall has tension (negative pressure) down to depth Z0 = 2c ÷ (unit weight × √Ka). An unsupported vertical cut in clay can stand up to Hc = 4c ÷ (unit weight × √Ka).</li>
+</ul>
+
+<h3>2.7 Slope stability</h3>
+<ul>
+<li><b>Factor of safety</b> = shear strength available ÷ shear stress needed to hold the slope. A slope is safe if it is above 1; designs use 1.3 to 1.5 for permanent slopes.</li>
+<li><b>Infinite slope</b> (long slope, sliding parallel to the surface): dry cohesionless soil: F = tan φ ÷ tan β, where β is the slope angle; the slope is safe only if β is less than φ. With seepage parallel to the surface and the water table at the surface, F is roughly half of that value.</li>
+<li><b>Finite slope</b> (curved failure surface): failure may be at the <i>toe</i> (most common), above the toe (<i>slope failure</i>) or below the toe (<i>base failure</i>, soft soil at the bottom). The <b>method of slices</b> divides the sliding mass into vertical strips: F = (cohesion × arc length + tan φ × Σ weight × cos α) ÷ Σ weight × sin α, where α is the angle of each slice's base. Try many circles; the smallest F governs. The <b>stability number</b> chart of Taylor gives quick answers for homogeneous slopes.</li>
+<li>Slopes fail more often after heavy rain or sudden drawdown, because pore water pressure rises and effective stress falls.</li>
+</ul>
+
+<h3>2.8 Bearing capacity and site exploration</h3>
+<ul>
+<li><b>Bearing capacity</b> is the load per unit area a foundation soil can carry. <b>Ultimate</b> bearing capacity is at shear failure; <b>safe</b> bearing capacity = ultimate ÷ factor of safety (usually 3). Terzaghi: for a strip footing, q = c × Nc + γ × Df × Nq + 0.5 × γ × B × Nγ, where Nc, Nq and Nγ are factors that depend on φ. Types of failure: general shear (dense sand, stiff clay), local shear, punching shear (loose).</li>
+<li><b>Exploration:</b> test pits, auger holes, boreholes with samples. Field tests: standard penetration test (blows for 300 millimetres), cone penetration, plate load, vane shear. Boring depth is about 1.5 times the footing width below the base or until a hard layer; spacing is 15 to 30 metres for a building site.</li>
+</ul>
+<p class="note"><b>Source read:</b> ICAR e-course, <i>Soil Mechanics</i> (32 lessons in four modules). I read most of the text for phase relations, classification, strength, compaction, permeability, consolidation, earth pressure and slope stability.</p>
+
+<h2 id="irr">3. Irrigation</h2>
+<div class="what"><b>What it does:</b> explains how to measure water, move it through channels, work out how much a crop needs, and apply it with the right method.</div>
+
+<h3>3.1 Water resources and projects</h3>
+<ul>
+<li>Irrigation projects by size (cultivable command area): <b>major</b> above 10,000 hectares; <b>medium</b> 2,000 to 10,000; <b>minor</b> below 2,000. Irrigation sources: canals (from rivers, with or without a storage dam), tanks, and wells. <b>Perennial canals</b> have water all year from a reservoir; <b>inundation canals</b> take water only in the flood season.</li>
+<li><b>Environmental effects</b> and ways to reduce them are in the short notes (see the extra points section). Inter-basin water transfer moves water from a surplus river basin to a short one; it needs an environmental impact assessment that studies land, water, people, wildlife and health before approval.</li>
+<li><b>Water measurement in open channels:</b> weirs, flumes, orifices; in pipes: orifice meter, water meter, propeller meter.</li>
+</ul>
+
+<h3>3.2 Weirs, flumes and orifices</h3>
+<table><tr><th>Device</th><th>Idea</th><th>Discharge</th></tr>
+<tr><td>Rectangular sharp-crested weir</td><td>A thin plate across the channel; water flows over the crest. Depth of water above the crest (head) gives the flow.</td><td>Q = (2/3) × Cd × √(2 g) × L × H<sup>3/2</sup>. L is crest length, H is head. With end contractions, effective length = L − 0.1 × n × H, where n is the number of end contractions (0, 1 or 2).</td></tr>
+<tr><td>Triangular (V-notch) weir</td><td>Good for small flows because head changes a lot with small flow changes.</td><td>Q = (8/15) × Cd × √(2 g) × tan(θ ÷ 2) × H<sup>5/2</sup>; for a 90 degree notch, Q is about 1.4 × H<sup>5/2</sup> in metric units.</td></tr>
+<tr><td>Cipolletti weir</td><td>A trapezoidal weir with side slopes 1 horizontal to 4 vertical, so that it needs no end-contraction correction.</td><td>Q = 1.86 × L × H<sup>3/2</sup> (metric).</td></tr>
+<tr><td>Broad-crested weir</td><td>A wide crest; flow becomes critical over the crest.</td><td>Q = about 1.7 × L × H<sup>3/2</sup> (metric).</td></tr>
+<tr><td>Parshall flume</td><td>A narrowing channel with a throat and a sloping floor; works with little head loss and with silty water.</td><td>Q = K × (head)<sup>n</sup>, with constants fixed by throat width.</td></tr>
+<tr><td>Cut-throat flume</td><td>A simpler flat-bottomed flume, easy to build in the field.</td><td>Q from a head-discharge chart or equation.</td></tr>
+<tr><td>Orifice (submerged or free)</td><td>An opening in a gate; used in outlets of canals.</td><td>Q = Cd × a × √(2 g h).</td></tr></table>
+<ul><li><b>Free flow and submerged flow:</b> when the downstream water is high enough to affect the upstream head, the flow is <i>submerged</i> and a correction factor is needed. Flumes keep free flow longer than weirs, which is why they are chosen on flat land.</li></ul>
+
+<h3>3.3 Open-channel flow and channel design</h3>
+<ul>
+<li><b>Open-channel flow</b> has a free surface. <b>Specific energy</b> = depth + velocity² ÷ (2 g). At <b>critical depth</b>, the Froude number = 1. If the Froude number is below 1, flow is <b>sub-critical</b> (tranquil); above 1 it is <b>super-critical</b> (rapid). A <b>hydraulic jump</b> is the sudden rise from super-critical to sub-critical flow; it wastes energy, and is used below spillways.</li>
+<li><b>Manning's equation:</b> velocity = (1 ÷ n) × R<sup>2/3</sup> × S<sup>1/2</sup>, where n is the roughness coefficient (about 0.012 for smooth concrete, 0.025 for earth channels in fair order, 0.035 for weedy ones), R is the hydraulic radius (area ÷ wetted perimeter) and S is the bed slope. Discharge = area × velocity.</li>
+<li><b>Chezy's equation:</b> velocity = C × √(R × S). Kutter's and Bazin's formulas give C.</li>
+<li><b>Best hydraulic section:</b> for a given area, the section with the least wetted perimeter carries the most. A trapezoidal section is best when the sides are half a regular hexagon (side slope 1 vertical to 0.577 horizontal) and R = depth ÷ 2. The best rectangular section has width = 2 × depth.</li>
+<li><b>Non-silting, non-scouring channels (Kennedy's theory):</b> critical velocity V0 = 0.55 × m × D<sup>0.64</sup>, where D is the depth in metres and m is a critical velocity ratio (about 1 for ordinary silt). <b>Lacey's regime theory:</b> a channel that carries silt of its own kind settles into a "regime" shape; it uses the silt factor f = 1.76 × √(particle size in mm): velocity = (Q × f² ÷ 140)<sup>1/6</sup>, and wetted perimeter = 4.75 × √Q (Q in cubic metres per second).</li>
+<li><b>Permissible velocities in earth channels:</b> fine sand about 0.3 metre per second; loam 0.5 to 0.9; clay 1.0 to 1.5; gravel 1.2 to 1.5. Freeboard is about 0.3 to 0.9 metre. <b>Canal lining</b> (concrete, brick, soil cement, plastic film) cuts seepage (earth channels lose 20 to 50 percent), prevents weeds and waterlogging, and allows higher velocity and a smaller section.</li>
+</ul>
+
+<h3>3.4 Canal structures</h3>
+<ul>
+<li>A <b>diversion head works</b> (weir or barrage) raises the river to feed a canal. A <b>cross-regulator</b> holds the level in the main canal so that branches can draw water. <b>Outlets (modules)</b> deliver water from a distributary to a field channel: <i>non-modular</i> (the flow varies with levels), <i>semi-modular</i> (the flow depends only on the upstream level), and <i>modular</i> (constant flow). Examples: the pipe outlet, the open sluice, the Gibb's module, the Kennedy gauge outlet.</li>
+<li><b>Cross-drainage works</b> carry a canal across a natural stream: <i>aqueduct</i> (canal goes over the drain), <i>siphon aqueduct</i> (canal still goes over the drain, but the drain water is high and runs under pressure through barrels below the canal), <i>super passage</i> (drain goes over the canal), <i>canal siphon</i> (canal runs under pressure below the drain), <i>level crossing</i>, and <i>inlet and outlet</i>. A <b>fall</b> or <b>drop</b> lowers the canal bed on steep ground to keep the velocity safe. Escapes release extra water back to a drain. In field channels: farm turnouts, drop structures, culverts, checks and siphon tubes.</li>
+<li><b>Underground pipelines</b> (PVC, asbestos cement, concrete) cut seepage and evaporation, save land (no channel), and give pressure for sprinklers; the system needs an inlet, filter, pressure relief or standpipe, air vent, and outlets (alfalfa valve or hydrant).</li>
+</ul>
+
+<h3>3.5 Land grading and levelling</h3>
+<ul>
+<li><b>Land levelling</b> gives an even surface slope so that water spreads uniformly. Methods: the <i>plane (least-squares) method</i> and the <i>profile method</i> to find a best-fit surface; the <i>contour bench levelling</i> for steep ground. The aim is to make cut volume about equal to fill volume (allowing for shrinkage, about 10 to 20 percent more cut than fill). Earthwork volume between sections = average of the end areas × distance (the <b>prismoidal</b> or the <b>average end area</b> method). Laser levelling machines reduce water use by 20 to 30 percent and raise yield.</li>
+</ul>
+
+<h3>3.6 Soil-water-plant relations</h3>
+<ul>
+<li><b>Soil water movement</b> is by saturated flow (gravity), unsaturated flow (thin films, driven by suction) and vapour. Water moves from high energy to low energy. <b>Soil water potential</b> has gravitational, matric and osmotic parts; matric suction rises as the soil dries.</li>
+<li><b>Infiltration</b> is water entering the soil surface. Its rate falls with time and settles at the <b>basic infiltration rate</b>. Horton's equation: f = fc + (f0 − fc) × e<sup>−kt</sup>, where f is the rate, f0 the initial rate, fc the final rate, k a constant, t the time. Kostiakov: cumulative infiltration = k × t<sup>a</sup>. Measured by <i>double-ring infiltrometer</i> (an outer ring prevents lateral spread).</li>
+<li><b>Soil water constants</b> (the book's values): <b>saturation</b> (all pores full); <b>field capacity</b> (water held after free drainage, 1 to 3 days, at about 0.1 to 0.33 bar suction); <b>permanent wilting point</b> (about 15 bar, the plant cannot recover). <b>Available water</b> = field capacity − permanent wilting point; <b>total available water</b> = (field capacity − wilting point, as volume fraction) × root depth.</li>
+<li><b>Management allowed depletion</b> is the fraction of available water the crop can use before it is stressed (about 40 percent in clay, 50 percent in loam, 60 percent in sand for deep-rooted crops in the book). Allowable depletion = this fraction × total available water. Example: total available water 10.8 centimetres and fraction 0.5 give 5.4 centimetres, so irrigate when 5.4 centimetres have been used.</li>
+<li>Volumetric water content = water content on a dry-weight basis × bulk density (as a ratio to water density).</li>
+</ul>
+
+<h3>3.7 Evapotranspiration and crop water need</h3>
+<ul>
+<li><b>Evapotranspiration</b> = evaporation from soil and water + transpiration by plants (millimetres per day). <b>Reference evapotranspiration</b> is from a green grass surface about 0.12 metre tall, well watered. <b>Crop evapotranspiration</b> = reference value × crop coefficient (Kc), which changes through the stages: <i>initial</i> (low), <i>development</i> (rising), <i>mid-season</i> (highest, about 1.0 to 1.2), <i>late</i> (falling).</li>
+<li>Estimation methods: <i>temperature</i> (Blaney-Criddle, Hargreaves), <i>radiation</i>, <i>pan evaporation</i> (reference value = pan coefficient × pan evaporation; the Class A pan coefficient is about 0.7), and <i>combination</i> (FAO Penman-Monteith, the world standard). Direct measure: <i>lysimeter</i> (a soil tank on a balance) and <i>soil water balance</i>.</li>
+<li><b>Crop water requirement</b> = water for evapotranspiration + water for special needs (land preparation, leaching, losses). <b>Net irrigation requirement</b> = crop water need − effective rainfall − soil water used − groundwater contribution. <b>Gross irrigation requirement</b> = net ÷ application efficiency.</li>
+<li><b>Duty, delta and base period:</b> <b>Duty (D)</b> is the area irrigated by one unit of water flow (hectares per cubic metre per second). <b>Delta (Δ)</b> is the depth of water a crop needs over its base period (metres). <b>Base period (B)</b> is the number of days from first watering to last. Relation: D = 8.64 × B ÷ Δ. A high duty means water is used well.</li>
+<li><b>Irrigation scheduling</b> decides when and how much. Approaches: <i>soil moisture depletion</i> (irrigate at the allowable depletion), <i>water balance</i> (daily accounting), <i>climatological approach with the ratio of irrigation depth to cumulative pan evaporation</i> (for example 1.0 for wheat, 0.75 to 1.0 for maize, 0.4 for gram in the book), and <i>plant indicators</i> (leaf water potential, canopy temperature). <b>Full irrigation</b> aims at the highest yield; <b>deficit irrigation</b> gives less water, saving it for critical stages (flowering, grain filling).</li>
+</ul>
+
+<h3>3.8 Irrigation efficiencies</h3>
+<table><tr><th>Efficiency</th><th>Meaning</th></tr>
+<tr><td>Conveyance efficiency</td><td>Water delivered to the field ÷ water taken from the source, × 100.</td></tr>
+<tr><td>Application efficiency</td><td>Water stored in the root zone ÷ water delivered to the field, × 100.</td></tr>
+<tr><td>Storage efficiency</td><td>Water stored in the root zone ÷ water the root zone could hold (the refill need), × 100.</td></tr>
+<tr><td>Distribution efficiency</td><td>How even the water is across the field. Measures: Christiansen's uniformity coefficient (for sprinklers) and the low-quarter distribution uniformity (average of the lowest one quarter of depths ÷ average depth).</td></tr>
+<tr><td>Overall (project) efficiency</td><td>Water stored in the root zone ÷ water taken from the reservoir. In large Indian projects it is only about 35 to 40 percent.</td></tr>
+<tr><td>Crop water use efficiency</td><td>Yield ÷ evapotranspiration (kilograms per cubic metre or per millimetre).</td></tr></table>
+<ul><li>Losses in surface irrigation are <b>deep percolation</b> (water going below the roots) and <b>tail water runoff</b> (water running off the end). Their ratios show how to improve the design.</li></ul>
+
+<h3>3.9 Surface irrigation</h3>
+<ul>
+<li>Water flows over the land by gravity. Stages of an irrigation: <i>advance</i> (water moves down the field), <i>wetting</i>, <i>depletion</i> or <i>storage</i> (the inflow is cut), and <i>recession</i> (water leaves the upper end). Opportunity time is the time the water stays on a point and decides how much goes in.</li>
+<li><b>Furrow irrigation</b> for row crops: spacing about 50 to 60 centimetres on sandy soil, 100 centimetres or more on clay; slope at least 0.05 percent; stream per furrow 0.5 to 2.5 litres per second. Maximum non-erosive stream falls as slope rises (about 0.6 ÷ slope in percent litres per second is a common rule of thumb). Types: straight, contour, corrugation, and alternate (every other furrow, saving water). Length is shorter in coarse soil.</li>
+<li><b>Border irrigation</b> for close-sown crops: strips 3 to 15 metres wide and 60 to 350 metres long (shorter on sand, longer on clay), slope 0.05 to 1 percent, bounded by low dikes. Design uses a volume balance with the Kostiakov equation with a basic intake term (Z = k × t<sup>a</sup> + f0 × t).</li>
+<li><b>Basin irrigation</b> for paddy, orchards and gentle slopes: level plots with bunds. Maximum basin width falls as the slope rises (about 45 metres at 0.2 percent slope and 5 metres at 4 percent in the book). Temporary bunds are about 60 to 120 centimetres wide at the base and 15 to 30 centimetres high, with a freeboard of 10 centimetres. <b>Check basin</b> is a basin in a series; a <b>ring basin</b> serves a single tree.</li>
+</ul>
+
+<h3>3.10 Sprinkler irrigation</h3>
+<ul>
+<li>Water is sprayed through nozzles under pressure like rain. It suits sandy, uneven or shallow soils and water-scarce areas; it saves 30 to 50 percent of water over surface methods, but costs more and is affected by wind. It is not good for crops sensitive to wet leaves, nor for saline water.</li>
+<li><b>Types:</b> <i>rotating head</i> (one or two nozzles, 2 to 4 kilogram-force per square centimetre, application rate 4 to 20 millimetres per hour), <i>perforated pipe</i> (low pressure about 1 kilogram-force per square centimetre). By mobility: portable, semi-portable, semi-permanent, permanent, solid set, <i>set-move</i>, and moving systems such as the <i>centre pivot</i>, the <i>travelling gun</i> (rain gun) and the <i>lateral move</i>.</li>
+<li><b>Components:</b> pump and power unit, main and sub-main pipes, laterals (usually aluminium or plastic, about 6 to 12 metres in each length), risers, sprinklers, and fittings. Minimum riser height: 150 millimetres for 15 to 20 millimetre pipe and 300 millimetres for 25 millimetre pipe.</li>
+<li><b>Design basics:</b> nozzle discharge = Cd × area × √(2 × g × pressure head), with Cd 0.80 to 0.95. Sprinkler discharge = spacing along the lateral × spacing between laterals × application rate (litres per hour when spacing is in metres and rate is in millimetres per hour). The <b>application rate must be less than the soil's infiltration rate</b> to avoid runoff; maximum allowed rates in the book fall from about 51 millimetres per hour on coarse sand to about 13 on silt loam and 4 on heavy clay. Spacing is a share of the wetted diameter, smaller in wind (about 65 percent with no wind, 60 percent up to 6 kilometres per hour, 50 percent up to 13, and 30 percent above 13).</li>
+<li><b>Pressure and loss:</b> keep the pressure difference along a lateral below 20 percent of the higher pressure; keep flow velocity below about 3 metres per second (2.25 for plastic or asbestos cement). Use Hazen-Williams for friction; a <b>reduction factor F</b> (about 0.35 to 0.41 for several outlets) reduces the loss because flow falls along the lateral. Pump power (in horsepower) = discharge in litres per second × total head in metres ÷ (75 × pump efficiency). Fertiliser and chemicals can be applied through the system (<b>chemigation</b>).</li>
+<li><b>Evaluation:</b> uniformity is checked with catch cans in a grid; Christiansen's coefficient above 80 to 85 percent is good.</li>
+</ul>
+
+<h3>3.11 Drip (trickle) irrigation</h3>
+<ul>
+<li>Water is applied slowly at low pressure (about 1 to 1.5 kilogram-force per square centimetre at the emitter) directly to the root zone through emitters. It saves 40 to 70 percent of water, gives higher yield, reduces weeds and allows fertigation (fertiliser through water). It needs good filtering because emitters clog.</li>
+<li><b>Components:</b> pump, filter (<i>screen</i>, <i>disc</i>, <i>sand/media</i>, <i>hydrocyclone</i> for sand), fertiliser tank or venturi injector, pressure regulator and gauge, main and sub-main (PVC), laterals (low density polyethylene), emitters (drippers, micro-tubes, inline, online, <i>pressure-compensating</i> types that keep flow even), and a flushing valve.</li>
+<li><b>Design:</b> the daily need = crop evapotranspiration × a factor for the wetted share of the area, ÷ efficiency (about 0.9). Emitter discharge: q = k × (pressure head)<sup>x</sup>, where x is the emitter exponent (0.5 for fully turbulent flow; 1.0 for laminar emitters; near zero for pressure-compensating ones). Uniformity is judged by the <b>emission uniformity</b> (a ratio of the lowest-quarter to average emitter flow, above 90 percent is good); manufacturing variation is expressed by a coefficient of variation (below 5 percent is good). The pressure variation in a sub-unit is limited so that the flow varies by about 10 percent at most.</li>
+<li><b>Maintenance:</b> flush laterals, clean filters, treat water with acid for carbonate and chlorine for algae.</li>
+</ul>
+
+<h3>3.12 Irrigation economics and policy</h3>
+<ul>
+<li><b>Benefit-cost ratio</b> = present value of benefits ÷ present value of costs; a project is acceptable if it is above 1. <b>National Water Policy</b> puts drinking water first, then irrigation, hydropower, ecology, industry and navigation, and promotes <b>participatory irrigation management</b> (water users' associations manage the canal's distribution, the farmers pay for water by volume).</li>
+</ul>
+<p class="note"><b>Source read:</b> ICAR e-course, <i>Irrigation Engineering</i> by K. N. Tiwari and N. S. Raghuwanshi (48 lessons). I read the text on soil water, evapotranspiration, crop water requirement, scheduling, efficiency, surface irrigation and sprinkler design. I did not reach the drip lessons in the text, so the drip part follows the lesson list and standard textbooks.</p>
+
+<h2 id="drain">4. Drainage, land classes and problem soils</h2>
+<div class="what"><b>What it does:</b> explains how to remove excess water and salt from the root zone, how to classify land, and how to reclaim salty and alkali soils.</div>
+
+<h3>4.1 Why drain, and how</h3>
+<ul>
+<li><b>Waterlogging</b> means the water table rises into the root zone, so the roots have no air. Causes: canal seepage, over-irrigation, poor natural drainage, flood. Effects: poor root growth, lower yield, salt build-up, delayed field work. A usual safe rule: keep the water table 1.0 to 1.5 metres below the surface in crop seasons (deeper for salt control in dry regions).</li>
+<li><b>Surface drainage:</b> shaping land and digging shallow field drains (bedding, land levelling, grassed waterways) to remove rain or flood water. <b>Subsurface drainage:</b> buried perforated pipes (clay tile, concrete, corrugated plastic) or deep open ditches that lower the water table. <b>Vertical drainage</b> pumps from tube wells (useful where the aquifer is deep and fresh enough for reuse). <b>Biodrainage</b> uses deep-rooted trees (eucalyptus) that take water.</li>
+<li><b>Drainage coefficient:</b> the depth of surplus water removed from a field in 24 hours. In the book: about 0.6 to 2.5 centimetres a day for small open ditches. One millimetre per day is about 0.116 litres per second per hectare.</li>
+</ul>
+
+<h3>4.2 Design ideas for subsurface drains</h3>
+<ul>
+<li><b>Key soil properties:</b> <i>hydraulic conductivity</i> (K; from 10 to 50 metres a day in coarse gravelly sand, to below 0.002 in dense clay) and <i>drainable porosity</i> (the share of soil volume that drains by gravity: dense clay 1 to 2 percent, loams 4 to 8, fine sand 15 to 20, coarse sand 25 to 35).</li>
+<li><b>Steady-state theory</b> assumes rain keeps coming at a steady rate. <b>Hooghoudt's equation</b> balances the steady recharge with flow to the drains, using an <b>equivalent depth</b> to account for the extra resistance of curved (radial) flow near the drain. <b>Ernst's equation</b> splits the total head loss into vertical, horizontal, radial and entrance parts; it handles two layers. <b>Kirkham</b> and <b>Dagan</b> give other solutions.</li>
+<li><b>Unsteady-state (Glover-Dumm) theory</b> lets the water table fall between rains and is used where a falling water table is wanted within a set number of days.</li>
+<li><b>Typical design values:</b> drain depth 1.0 to 1.8 metres, spacing from 10 to 100 metres (wide in permeable soil, close in tight clay), pipe laid to a grade of at least 0.05 to 0.1 percent, collector outlets above ditch water level (at least 0.3 metre, so that it works freely). Pipes need an <b>envelope</b> (gravel or synthetic filter) in fine sand or silt to prevent entry of soil. In the book: maximum velocity in concrete collectors about 1.5 metres per second.</li>
+<li><b>Open ditch drains:</b> side slopes 1 : 1 to 2 : 1, kept clean of weeds; surface drains in <b>random</b>, <b>parallel</b>, <b>herringbone</b> or <b>cut-off</b> patterns. The cut-off (interceptor) drain stops seepage coming from higher land.</li>
+</ul>
+
+<h3>4.3 Salt balance and problem soils</h3>
+<ul>
+<li>Irrigation water brings salt. Crops take little. Salt leaves only if some water drains below the root zone, so <b>salt balance</b> needs drainage. A shallow salty water table also adds salt by capillary rise.</li>
+<li><b>Leaching requirement</b> is the extra water that must go below the roots to keep salt from building up. The simple form: leaching fraction = salinity of irrigation water ÷ salinity of drainage water. Example: irrigation water 1.2 decisiemens per metre and drainage water 12 give 10 percent. Real fields need more because leaching is partial (efficiency about 0.2 to 0.5 in fine soils, above 0.5 in coarse soils).</li>
+<li><b>Classification</b> (from the saturation extract of a soil sample):
+<table><tr><th>Class</th><th>Electrical conductivity</th><th>Exchangeable sodium percentage</th><th>pH</th></tr>
+<tr><td>Saline</td><td>above 4 decisiemens per metre</td><td>below 15</td><td>below 8.5</td></tr>
+<tr><td>Alkali (sodic)</td><td>below 4</td><td>above 15</td><td>above 8.5</td></tr>
+<tr><td>Saline-alkali</td><td>above 4</td><td>above 15</td><td>about 8.5 or more</td></tr></table></li>
+<li>The <b>sodium adsorption ratio</b> of water = sodium ÷ √((calcium + magnesium) ÷ 2), with ions in milliequivalents per litre. For values from 5 to 30, the exchangeable sodium percentage is close to it (SAR 10 is about 12 percent). Alkali soils have a white or black crust, poor structure, hard pans, and high pH, which causes crust and poor water entry. <b>Residual sodium carbonate</b> in irrigation water above 2.5 milliequivalents per litre is unsafe.</li>
+<li><b>Reclamation of saline soils:</b> leach the salt with good water, with surface or subsurface drainage so salt does not return. Raise bunds, level the land, add organic matter, grow salt-tolerant crops (barley, cotton, sugar beet).</li>
+<li><b>Reclamation of alkali soils:</b> replace sodium on the clay with calcium (gypsum is the usual amendment; also pyrite, sulphur, or molasses and press mud), then leach the displaced sodium out. <b>Gypsum requirement</b> = (the sodium to be replaced, in milliequivalents per 100 grams) × 86 milligrams (the weight of gypsum per milliequivalent) × (soil weight) ÷ purity. The book's worked example: reducing exchangeable sodium percentage from 44.6 to 14.5 meant replacing 8.3 milliequivalents per 100 grams, giving about 13.9 tonnes of gypsum per hectare for the top 15 centimetres; then multiply by about 1.25 for incomplete exchange and divide by the gypsum's purity. Apply in split doses with light irrigation. Biological and cropping practices (rice first, then green manure, <i>dhaincha</i>) help.</li>
+</ul>
+
+<h3>4.4 Land classification and land use planning</h3>
+<ul>
+<li><b>Land capability classification</b> (United States system adopted in India) has eight classes. <b>Class I to IV</b> are suited for regular cultivation, with limits increasing: Class I has no important limitation; Class II needs simple practices; Class III needs strong practices (terraces, strip cropping); Class IV is only occasionally cultivated. <b>Class V to VIII</b> are not for ordinary cultivation: V (wet or stony but flat; pasture and forest), VI (steep; pasture or forest), VII (very severe; pasture or forest), VIII (rock, desert, steep; only for wildlife, recreation, water supply). Subclasses show the limitation: e = erosion, w = wetness, s = soil, c = climate.</li>
+<li><b>Land evaluation</b> judges land for a particular use (irrigable land classification looks at soil depth, texture, slope, drainage and salinity). <b>Land use planning</b> chooses the best use on watershed units, balancing crops, pasture, forest and conservation.</li>
+</ul>
+<p class="note"><b>Source read:</b> ICAR e-course, <i>Drainage Engineering</i> by M. K. Jha and K. Yella Reddy (16 lessons). I read the lessons on drainage coefficients, steady-state equations, salt balance, classification and reclamation. <i>Soil and Water Conservation Engineering</i> (outline) for land capability.</p>
+
+<h2 id="gw">5. Groundwater, wells and drilling</h2>
+<div class="what"><b>What it does:</b> explains where underground water is stored, how it flows to a well, how wells are built, and how much a well can give.</div>
+<ul>
+<li><b>Aquifer</b> = a rock or soil layer that stores and gives water (sand, gravel, fractured rock). <b>Aquiclude</b> holds water but gives it very slowly (clay). <b>Aquifuge</b> neither holds nor gives (solid rock). <b>Unconfined (water-table) aquifer</b> has a free water table. <b>Confined (artesian) aquifer</b> lies between two tight layers; the water level rises above the top of the aquifer (the <i>piezometric surface</i>), and a well may flow without pumping. <b>Perched</b> water is held above the main water table by a small tight lens.</li>
+<li><b>Porosity</b> = voids ÷ total volume. <b>Specific yield</b> = the share of the volume that drains by gravity (sand about 25 percent, clay 3 percent). <b>Specific retention</b> = the share held (porosity = specific yield + specific retention). <b>Storage coefficient</b> = water released from a column of the aquifer per unit area per unit fall in head: about 0.01 to 0.3 for unconfined, and 10<sup>−5</sup> to 10<sup>−3</sup> for confined aquifers. <b>Transmissivity</b> = hydraulic conductivity × aquifer thickness.</li>
+<li><b>Darcy's law</b> governs flow. <b>Recharge</b> comes from rain, canal seepage, irrigation return flow, and artificial recharge (recharge pits, wells, check dams, percolation tanks). <b>Safe yield</b> is the yearly draft that does not cause long-term decline. <b>Stage of development</b> = annual groundwater draft ÷ annual replenishable recharge; above 100 percent is over-exploited.</li>
+</ul>
+<h3>Flow to a well</h3>
+<ul>
+<li><b>Steady flow, confined aquifer (Thiem):</b> discharge = 2π × transmissivity × (drawdown difference) ÷ ln(outer radius ÷ inner radius), using observation wells at two radii.</li>
+<li><b>Steady flow, unconfined aquifer (Dupuit):</b> discharge = π × conductivity × (h2² − h1²) ÷ ln(r2 ÷ r1), where h is the saturated depth at each radius.</li>
+<li><b>Non-steady flow (Theis):</b> drawdown s = Q ÷ (4π T) × W(u), with u = r² × S ÷ (4 × T × t), where r is the distance, S the storage coefficient and t the time; W(u) is the well function. <b>Jacob's straight-line method</b> (for small u) plots drawdown against log of time: T = 2.303 × Q ÷ (4π × drawdown per log cycle).</li>
+<li><b>Specific capacity</b> = discharge ÷ drawdown (litres per minute per metre); it shows well performance. <b>Radius of influence</b> is the distance beyond which pumping causes no measurable drawdown. <b>Well interference</b> happens when drawdown cones overlap; wells are spaced to avoid it. A <b>pumping test</b> (constant discharge for 24 to 72 hours with observation wells) gives transmissivity and storage coefficient.</li>
+</ul>
+<h3>Types of wells and construction</h3>
+<ul>
+<li><b>Open (dug) wells</b>: 3 to 10 metres across and shallow (to 20 metres); lined with brick or stone; yield 5 to 20 cubic metres an hour from a small area. <b>Dug-cum-bored well</b> deepens by boring inside. <b>Shallow tube well</b>: depth up to about 70 metres; <b>deep tube well</b>: greater depth; the <b>strainer</b> (slotted pipe) sits against the water-bearing layer; <b>gravel pack</b> around it keeps out sand and increases the effective well radius. <b>Cavity well</b> in confined aquifers needs no strainer. <b>Infiltration gallery</b> and <b>collector well</b> collect water over a long length. <b>Filter point</b> (driven well) is used in shallow sand.</li>
+<li><b>Drilling methods:</b> <i>cable-tool (percussion)</i>: a heavy bit is dropped repeatedly; good in hard rock and boulders; slow. <i>Hydraulic rotary</i>: a spinning bit with drilling mud carried to the surface; fast in soft layers; <i>reverse circulation rotary</i> for large wells. <i>Air rotary and down-the-hole hammer</i> for hard rock. <i>Auger</i> for shallow soft ground. <i>Jetting</i> and <i>washing</i> for small wells in loose soil.</li>
+<li><b>Well development</b> removes fine material from near the well, raising yield: <i>surging</i> (plunger), <i>over-pumping</i>, <i>backwashing</i>, compressed air, or chemical treatment (polyphosphate). <b>Well design:</b> slot opening is chosen from the grain size of the aquifer (often the size which holds back 40 to 60 percent of the aquifer material); entrance velocity through the openings is kept below about 3 centimetres per second to reduce clogging; casing is of mild steel, PVC or other.</li>
+</ul>
+<h3>Pumps for wells</h3>
+<ul><li>Centrifugal pumps (surface; suction lift limited to about 6 to 7 metres), vertical turbine pumps (deep wells, driven from the surface by a shaft), submersible pumps (motor and pump below water; no priming), jet pumps, and airlift. Pump choice depends on lift, discharge, efficiency, and cost. <b>Pump efficiency</b> is the water power divided by the power at the shaft; <b>overall efficiency</b> includes the motor.</li></ul>
+<p class="note"><b>Source:</b> ICAR e-course, <i>Ground Water, Wells and Pumps</i> (title from the list). I did not read the text; this unit is from standard textbooks, so please check typical values against your own book.</p>
+
+<h2 id="survey">6. Surveying</h2>
+<div class="what"><b>What it does:</b> measures lengths, angles and heights on land, so you can make maps, set out fields and canals, and work out earthwork.</div>
+<ul>
+<li><b>Principle:</b> work from the whole to the part, and fix each new point from at least two known points. Surveys can be plane (small area, the ground treated as flat) or geodetic (large area, curvature of the earth counts).</li>
+<li><b>Chain surveying</b> (best for small, open, flat areas): the <i>Gunter's chain</i> is 66 feet with 100 links; a metric chain is 20 or 30 metres. Tools: chain, tape, arrows, ranging rods, offset rod, cross staff (right-angle offsets), optical square. <b>Ranging</b> puts rods in a straight line. <b>Offsets</b> measure sideways from the chain line to details (perpendicular or oblique). A well-conditioned triangle has angles between 30 and 120 degrees. A <b>tie line</b> checks the work. Errors: <i>cumulative</i> (chain too long or short, sag) and <i>compensating</i>. Correct area for a chain of wrong length: true area = (L'/L)² × measured area.</li>
+<li><b>Compass surveying:</b> measures <b>bearings</b> (angle from north): <i>whole circle bearing</i> (0 to 360 degrees) or <i>quadrant bearing</i> (N or S, then angle, then E or W). <b>Back bearing</b> = forward bearing ± 180 degrees. <b>Local attraction</b> (magnets and iron nearby) is found when the forward and back bearings do not differ by exactly 180 degrees. <b>Magnetic declination</b> is the angle between true north and magnetic north.</li>
+<li><b>Plane table surveying:</b> the map is drawn in the field on a board. Parts: board, tripod, alidade, spirit level, plumbing fork, trough compass. Methods: <i>radiation</i>, <i>intersection</i>, <i>traversing</i>, <i>resection</i> (finding the station's own position from known points: two-point problem, three-point problem solved by trial, Bessel's or Lehmann's method). Setting up needs <b>levelling</b>, <b>centering</b> and <b>orientation</b>; the last is most important.</li>
+<li><b>Levelling</b> finds heights. Tools: dumpy level, tilting level, automatic level, levelling staff. Terms: <b>benchmark</b> (a point of known height), <b>backsight</b> (reading on a point of known height), <b>foresight</b>, <b>intermediate sight</b>, <b>change point</b> (turning point), <b>height of instrument</b>, <b>reduced level</b>. <b>Height of instrument method:</b> height of instrument = reduced level of benchmark + backsight; reduced level = height of instrument − foresight (or intermediate). <b>Rise and fall method:</b> rise or fall = difference of consecutive readings; it checks every point. Check: sum of backsights − sum of foresights = last reduced level − first reduced level. <b>Curvature and refraction</b>: combined correction in metres = 0.0673 × (distance in km)²; equal backsight and foresight distances cancel it. <b>Types:</b> simple, differential, profile (longitudinal and cross-section), reciprocal, fly levelling.</li>
+<li><b>Theodolite:</b> measures horizontal and vertical angles precisely. Parts: telescope, vertical circle, horizontal circle with verniers, plate levels, tribrach, tripod. <b>Temporary adjustments:</b> setting up, centering, levelling, focusing. <b>Face left and face right</b> readings are averaged to remove instrument errors. <b>Traversing</b> measures angles and lengths around a closed or open polygon. <b>Closing error</b> is the gap; Bowditch's rule shares it among the sides in proportion to their lengths. <b>Latitude</b> = length × cos(bearing); <b>departure</b> = length × sin(bearing). The sum of interior angles of a closed polygon with n sides = (2n − 4) × 90 degrees.</li>
+<li><b>Tacheometry</b> finds distance by stadia readings: distance = 100 × (staff intercept) for a level telescope with the usual multiplying constant 100.</li>
+<li><b>Contouring:</b> a <b>contour</b> is a line joining points of equal height; <b>contour interval</b> is the vertical gap between lines. Rules: contours are closed lines; they never cross, except at an overhanging cliff or cave; close spacing means a steep slope, wide spacing a gentle slope; equal spacing is a uniform slope; contours cross ridges and valleys at right angles; a contour is perpendicular to the steepest slope. <b>Methods:</b> <i>direct</i> (points at the chosen height are found and plotted) and <i>indirect</i> (spot heights on a grid then interpolated). Uses: choosing sites, canal alignment, reservoir capacity (areas between contours), and terrace layout. <b>Gradient</b> = vertical rise ÷ horizontal distance.</li>
+<li><b>Area and volume:</b> area by trapezoidal rule, Simpson's rule, or by dividing into triangles; volume from cross sections (average end area) or from contour areas (prismoidal formula). Modern tools: total station, global positioning system, remote sensing and geographic information systems.</li>
+</ul>
+<p class="note"><b>Source:</b> ICAR e-course, <i>Surveying and Levelling</i> (title from the list). Written from standard textbooks.</p>
+
+<h2 id="struct">7. Strength of materials and structures</h2>
+<div class="what"><b>What it does:</b> explains how materials carry load, so you can check whether a beam, shaft, column or truss will hold.</div>
+<ul>
+<li><b>Stress</b> = force ÷ area (normal or shear). <b>Strain</b> = change in length ÷ original length. <b>Hooke's law:</b> stress is proportional to strain within the elastic limit; the ratio is <b>Young's modulus (E)</b>. <b>Shear modulus (G)</b> relates shear stress to shear strain; <b>bulk modulus (K)</b> relates pressure to volume change. <b>Poisson's ratio</b> = sideways strain ÷ lengthways strain (about 0.3 for steel). Relations: E = 2G(1 + Poisson's ratio) and E = 3K(1 − 2 × Poisson's ratio).</li>
+<li><b>Stress-strain curve of mild steel:</b> elastic limit, <b>yield point</b>, strain hardening, <b>ultimate stress</b>, necking, fracture. <b>Factor of safety</b> = yield (or ultimate) stress ÷ working stress. <b>Elongation of a bar</b> = force × length ÷ (area × E). <b>Thermal stress</b> in a fixed bar = E × expansion coefficient × temperature rise. <b>Strain energy</b> in a bar = ½ × stress × strain × volume. Sudden load causes twice the stress of a gradual load.</li>
+<li><b>Beam:</b> a member loaded at right angles. Types: simply supported, cantilever, overhanging, fixed, continuous. Loads: point, uniformly distributed, varying. <b>Shear force</b> is the sum of vertical forces on one side of a section; <b>bending moment</b> is the sum of moments on one side. Shear force and bending moment diagrams: where the shear force is zero the bending moment is maximum; the slope of the bending moment diagram is the shear force. Standard results: simply supported beam with a central point load W: maximum moment = W × L ÷ 4; with uniformly distributed load w per metre: maximum moment = w × L² ÷ 8; cantilever with end load: W × L; cantilever with uniformly distributed load: w × L² ÷ 2.</li>
+<li><b>Bending equation:</b> M ÷ I = σ ÷ y = E ÷ R, where M is the bending moment, I the moment of inertia, σ bending stress at distance y from the neutral axis, and R the radius of curvature. <b>Section modulus</b> Z = I ÷ y(max); maximum stress = M ÷ Z. For a rectangle: Z = b × d² ÷ 6; for a circle: π × d³ ÷ 32. <b>Shear stress in beams</b> = shear force × (area above the layer × its centroid distance) ÷ (I × width); for a rectangle, maximum shear stress = 1.5 × average.</li>
+<li><b>Deflection</b> of beams (double integration, or standard results): simply supported beam with central point load: W × L³ ÷ (48 × E × I); with uniformly distributed load: 5 × w × L⁴ ÷ (384 × E × I); cantilever with end load: W × L³ ÷ (3 × E × I); with uniformly distributed load: w × L⁴ ÷ (8 × E × I).</li>
+<li><b>Torsion of shafts:</b> T ÷ J = shear stress ÷ r = G × angle of twist ÷ L. For a solid circular shaft, polar moment of inertia J = π × d⁴ ÷ 32. <b>Power transmitted</b> = 2π × N × T ÷ 60 (N in revolutions per minute, T in newton metres, giving watts). A hollow shaft is lighter for the same strength.</li>
+<li><b>Columns:</b> short columns crush; long columns buckle. <b>Euler's formula:</b> buckling load = π² × E × I ÷ (effective length)². Effective length = length for both ends hinged; 0.5 for both fixed; 0.7 for one fixed one hinged; 2.0 for one fixed one free. <b>Slenderness ratio</b> = effective length ÷ radius of gyration.</li>
+<li><b>Principal stresses and Mohr's circle:</b> at any point, there are two perpendicular planes with no shear stress, which carry the maximum and minimum normal stress. Maximum shear stress = half the difference of the principal stresses. <b>Thin cylinder</b> (pipe or boiler): hoop stress = pressure × diameter ÷ (2 × thickness); longitudinal stress = pressure × diameter ÷ (4 × thickness), half the hoop stress.</li>
+<li><b>Trusses:</b> frames of straight members joined at pins and carrying loads only at joints, so each member is in tension or compression. A truss is <b>perfect</b> if members m = 2 × joints − 3. Methods: <i>method of joints</i> (equilibrium at each joint: sum of forces = 0) and <i>method of sections</i> (cut through three members and take moments). A <b>zero-force member</b> exists at an unloaded joint of two non-aligned members. Types of roof truss: king post, queen post, Howe, Pratt, Warren, fink.</li>
+<li><b>Structural materials:</b> steel (equal strength in tension and compression), reinforced concrete (steel carries tension, concrete compression), timber (wood), brick, stone. Basic design uses permissible stress or limit state design (Indian Standard codes).</li>
+</ul>
+<p class="note"><b>Source:</b> ICAR e-course, <i>Strength of Materials</i> and <i>Design of Structures</i> (titles from the list). Written from standard textbooks.</p>
+
+<h2 id="hydro">8. Hydrology, runoff and flood routing</h2>
+<div class="what"><b>What it does:</b> explains where rain goes, how to measure and estimate it, and how to predict runoff and floods from a catchment.</div>
+
+<h3>8.1 The water cycle and precipitation</h3>
+<ul>
+<li>The <b>hydrologic cycle</b>: evaporation and transpiration lift water to the air; it condenses to cloud and falls as <b>precipitation</b> (rain, snow, hail, dew); on the ground it is intercepted by leaves, stored in small hollows, soaks in (infiltration), or flows off (runoff); infiltrated water reaches groundwater and flows slowly to streams (base flow) and finally to the sea.</li>
+<li><b>Water balance of a catchment:</b> precipitation = runoff + evapotranspiration + change in storage (soil water, groundwater, reservoirs).</li>
+<li><b>Causes of rain (types):</b> <i>convectional</i> (warm moist air rises, short, heavy, local rain, common in tropics), <i>orographic</i> (air forced up a mountain), <i>cyclonic</i> (air flows into a low pressure area; <i>frontal</i> when warm and cold air masses meet). Monsoon rain in India is largely orographic and cyclonic.</li>
+<li><b>Measurement of rainfall:</b> non-recording gauge (the Symons gauge is a collector with a funnel and a measuring glass, read daily at 8:30 in the morning in India). Recording gauges: <i>tipping bucket</i> (counts small tips), <i>weighing</i>, and <i>float</i> (siphon) types; these give the <b>intensity</b> and a <b>mass curve</b> of rain. Rain is expressed as depth in millimetres. Weather radar and satellites give wide coverage. Gauge density: in plains about 1 gauge per 520 square kilometres, in hilly areas more.</li>
+<li><b>Presentation of data:</b> <i>hyetograph</i> (bar chart of intensity against time), <i>mass curve</i> (cumulative rain against time; its slope is intensity), <i>intensity-duration-frequency curves</i> (for design rain).</li>
+<li><b>Missing data:</b> if a gauge has a missing record, estimate it from neighbours. If the normal annual rain of the neighbours is within 10 percent of the gauge, use their arithmetic mean; otherwise use the <b>normal ratio method</b> (each neighbour's rain is scaled by the ratio of normals, then averaged).</li>
+<li><b>Consistency of record</b> (checking that the gauge conditions did not change): <b>double mass curve</b> plots cumulative rain at the test gauge against the cumulative average of several nearby gauges; a bend in the straight line shows a change; the earlier data are corrected by the ratio of slopes.</li>
+<li><b>Mean areal rainfall</b> from several gauges: <i>arithmetic average</i> (flat area, evenly spread gauges), <i>Thiessen polygon</i> (each gauge is weighted by the area closest to it), <i>isohyetal method</i> (lines of equal rain; the most accurate in hills).</li>
+<li><b>Frequency analysis:</b> the <b>return period</b> T is the average number of years between events equal to or greater than a given size; probability of exceedance in any year = 1 ÷ T. <b>Weibull plotting position:</b> arrange n yearly values from largest to smallest; the return period of the value with rank m is T = (n + 1) ÷ m. The chance an event of return period T occurs at least once in N years = 1 − (1 − 1/T)<sup>N</sup>. Common distributions: Gumbel (extreme value), log-normal, log-Pearson type III.</li>
+</ul>
+
+<h3>8.2 Hydrologic losses (abstractions)</h3>
+<ul>
+<li><b>Interception</b> (rain caught by leaves) and <b>depression storage</b> (small puddles). <b>Evaporation</b> from open water is measured by the <b>Class A pan</b> (121 centimetres wide, 25.5 centimetres deep; pan coefficient about 0.7 to convert to lake evaporation), and estimated by formulas (Meyer, Penman).</li>
+<li><b>Infiltration</b>: Horton's equation (above), Philip's, Green-Ampt (a sharp wetting front) and the <b>infiltration indices</b>: the <b>φ-index</b> (the constant rate of loss that makes the rain above it equal to the observed direct runoff) and the <b>W-index</b> (the same, after removing initial losses).</li>
+<li><b>Effective rainfall</b> (rain that becomes direct runoff) = total rain − all losses.</li>
+</ul>
+
+<h3>8.3 Catchment characteristics</h3>
+<ul>
+<li>A <b>watershed</b> (catchment, drainage basin) is the area from which all surface water drains to one outlet. Watersheds are grouped by size (for example micro, mini, sub-watershed and macro), but the size limits differ between schemes, so learn the limits from your own book.</li>
+<li><b>Shape factors:</b> <b>form factor</b> = area ÷ (length)²; <b>compactness (Gravelius) coefficient</b> = perimeter ÷ perimeter of a circle of the same area. A round basin gives a sharp, high peak; a long narrow one gives a flat, delayed peak.</li>
+<li><b>Stream order</b> (Strahler): a stream with no tributary is order 1; two order-1 streams make order 2, and so on. <b>Drainage density</b> = total length of streams ÷ area (high in impermeable, steep basins). <b>Bifurcation ratio</b> = number of streams of one order ÷ number of the next higher order (usually 3 to 5). <b>Time of concentration</b> is the time water from the farthest point takes to reach the outlet. Kirpich: tc (minutes) = 0.01947 × L<sup>0.77</sup> × S<sup>−0.385</sup>, with L (metres) the main channel length and S the slope (metre per metre).</li>
+</ul>
+
+<h3>8.4 Runoff and how to estimate it</h3>
+<ul>
+<li><b>Components:</b> surface runoff (overland flow), interflow (shallow subsurface flow), base flow (groundwater). <b>Factors:</b> rain intensity, duration and area covered; soil type, slope, land use, vegetation, antecedent moisture, drainage density, and shape of the catchment.</li>
+<li><b>Rational method</b> (small catchments, below about 50 square kilometres): Q = C × i × A ÷ 360 where Q is the peak discharge in cubic metres per second, C the runoff coefficient (0 to 1: about 0.1 for forest and 0.3 for cultivated land, 0.7 to 0.9 for pavements), i the intensity (millimetres per hour) for a duration equal to the time of concentration, and A the area in hectares. Assumes uniform rain over the whole area.</li>
+<li><b>Soil Conservation Service curve number method:</b> direct runoff Q = (P − Ia)² ÷ (P − Ia + S), where P is rain, Ia = 0.2 × S the initial loss, and the storage S (in millimetres) = 25400 ÷ CN − 254. <b>Curve number CN</b> (1 to 100; higher means more runoff) depends on hydrologic soil group (A sandy, high infiltration; B; C; D clay, low infiltration), land use, treatment, and <b>antecedent moisture condition</b> (I dry, II average, III wet). Runoff starts only when P is above Ia.</li>
+<li><b>Other methods:</b> empirical formulas (Dickens, Ryves, Inglis, used in India), runoff coefficient on yearly basis, infiltration index, and unit hydrograph.</li>
+<li><b>Measurement of runoff:</b> a stage-discharge (rating) curve, found by measuring velocity with a <b>current meter</b> at points in a cross-section (velocity at 0.6 of the depth, or the average of 0.2 and 0.8 depths) and multiplying by area; weirs and flumes for small streams; <b>area-velocity</b> and <b>float</b> methods, and the <b>slope-area method</b> (uses Manning's equation) for floods.</li>
+</ul>
+
+<h3>8.5 Hydrographs</h3>
+<ul>
+<li>A <b>hydrograph</b> is a graph of discharge against time at a point of a stream. Parts: <b>rising limb</b>, <b>peak</b>, <b>recession (falling) limb</b>. <b>Base flow separation</b> splits it into direct runoff and base flow (straight line from the start of the rise to a point on the recession; or the master recession curve).</li>
+<li><b>Unit hydrograph</b> (Sherman): the direct runoff hydrograph from <b>1 centimetre</b> of effective rain falling uniformly over the basin at a uniform rate for a stated duration. <b>Assumptions:</b> constant time base for the same duration; discharges are proportional to the effective rain (<i>linearity</i>); rain pulses superpose (<i>superposition</i>). It is <b>derived</b> by dividing the ordinates of a measured direct runoff hydrograph by the effective rain depth. Convert to another duration with the <b>S-curve</b> (the response to a continuous rain at a constant rate). A <b>synthetic unit hydrograph</b> (Snyder's, SCS triangular) is built from catchment properties when no flow records exist. The SCS triangular unit hydrograph: peak discharge = 0.208 × area (square km) × rain depth ÷ time to peak.</li>
+<li><b>Flood estimation:</b> empirical formulas, rational method, unit hydrograph, and flood frequency analysis. Design flood is chosen by return period: 25 years for farm structures, 50 to 100 for small dams, and above 100 for large dams.</li>
+</ul>
+
+<h3>8.6 Routing of floods</h3>
+<ul>
+<li><b>Routing</b> traces a flood wave as it moves through a reservoir or a river reach. The basic equation is storage change = inflow − outflow (<b>continuity</b>).</li>
+<li><b>Reservoir (level pool) routing:</b> the reservoir is level, so storage and outflow are both functions of the water level; use the <b>storage-indication (Puls) method</b> step by step. The peak outflow occurs where the outflow curve crosses the inflow hydrograph, and it is lower and later than the peak inflow.</li>
+<li><b>Channel routing, Muskingum method:</b> storage = K × [x × inflow + (1 − x) × outflow], where K is the travel time of the wave and x a weight from 0 to 0.5 (0 acts like a reservoir, 0.5 means no attenuation). Outflow at the end of a time step is a weighted sum of the present inflow, the previous inflow and the previous outflow, with the weights from K, x and the time step.</li>
+<li><b>Flood management:</b> structural (dams, embankments or levees, channel improvement, flood detention basins, diversions) and non-structural (forecasting and warning, flood zoning, flood insurance). <b>Drought management</b> uses watershed measures, water harvesting, contingency crops and groundwater use.</li>
+</ul>
+<p class="note"><b>Source:</b> ICAR e-course, <i>Watershed Hydrology</i> (32 lessons: precipitation, abstractions, watershed geomorphology, runoff, hydrograph, routing, flood and drought management). I read the lesson list; the explanations are from standard textbooks.</p>
+
+<h2 id="cons">9. Soil and water conservation and erosion control structures</h2>
+<div class="what"><b>What it does:</b> explains how soil is lost to water and wind, how much is lost, and how to stop it with plants, earth works and structures.</div>
+
+<h3>9.1 Erosion by water</h3>
+<ul>
+<li><b>Soil erosion</b> is the detaching, carrying and depositing of soil by water or wind. <b>Natural (geological) erosion</b> is slow; <b>accelerated erosion</b> from human activity (clearing, ploughing along slope, overgrazing) is far faster.</li>
+<li><b>Stages of water erosion:</b> <b>splash</b> (raindrops hit and throw particles), <b>sheet</b> (thin layer removed evenly), <b>rill</b> (small channels, can be removed by ploughing), <b>gully</b> (large channels too big to fill by tillage), <b>stream bank</b> erosion, and <b>landslide</b> or mass movement.</li>
+<li><b>Mechanics:</b> raindrop impact detaches particles; flowing water carries them. Detachment depends on drop size and speed; transport on flow depth, velocity and slope. Flow cuts when its tractive force exceeds the soil's resistance.</li>
+<li><b>Factors:</b> climate (rain amount, intensity), soil (erodibility: silt and fine sand erode most; clay and organic matter bind), topography (steeper and longer slopes erode more), vegetation (cover protects), and management.</li>
+</ul>
+<h3>9.2 Soil loss estimation</h3>
+<ul>
+<li><b>Universal Soil Loss Equation (USLE):</b> A = R × K × L × S × C × P. A is the yearly soil loss (tonnes per hectare); <b>R</b> rainfall erosivity (kinetic energy × maximum 30-minute intensity); <b>K</b> soil erodibility; <b>L</b> slope length factor; <b>S</b> slope steepness factor (LS together is the topographic factor); <b>C</b> cover and management (1 for bare soil; 0.01 for forest); <b>P</b> support practice (1 for none; less than 1 with contouring, strip cropping, terracing). <b>Revised USLE (RUSLE)</b> improves each factor; <b>Modified USLE (MUSLE)</b> replaces rainfall energy with runoff volume and peak to estimate sediment yield from single storms. <b>Permissible (tolerable) soil loss</b> is about 5 to 12 tonnes per hectare per year depending on soil depth.</li>
+<li><b>Sediment yield</b> = the soil that reaches the outlet. <b>Sediment delivery ratio</b> = sediment yield ÷ gross erosion; it falls as the catchment gets larger. Reservoir sedimentation reduces storage; <b>trap efficiency</b> depends on capacity ÷ inflow (Brune's curve).</li>
+</ul>
+<h3>9.3 Control measures</h3>
+<ul>
+<li><b>Agronomic (biological) measures:</b> contour cultivation, strip cropping, cover crops, crop rotation, mulching, <b>mixed cropping</b>, intercropping, grass cover, <b>agroforestry</b>, and minimum tillage. They reduce raindrop impact and runoff and are cheapest for gentle slopes (below 2 to 5 percent).</li>
+<li><b>Mechanical measures</b> (earth works) for steeper land:
+ <ul>
+ <li><b>Contour bunds</b> (for slopes up to about 6 percent in low-rain areas, below 600 millimetres): small embankments along the contour that hold rain and let it soak in. <b>Graded (channel) bunds</b> (in heavy-rain or poorly permeable soils): bunds with a gentle slope (about 0.2 to 0.5 percent) along them that carry excess water safely to a grassed waterway. <b>Vertical interval</b> between bunds rises with slope; <b>horizontal interval</b> = vertical interval ÷ slope.</li>
+ <li><b>Terraces:</b> <i>bench terraces</i> change a steep slope (about 6 to 33 percent) into level steps (cut and fill); suit deep soils and high rain; <i>broad-base terraces</i> (graded or level) for gentle slopes; <i>channel (Nichols) terraces</i>; <i>hillside ditches</i>, <i>orchard (individual basin) terraces</i>. Bench terrace types: level, outward sloping (low rain, shallow), inward sloping (high rain, drains to inner drain), and <i>puertorican</i> (inward sloping, with a ditch).</li>
+ <li><b>Grassed waterways</b> are shallow, broad, grass-lined channels that take runoff from terraces and bunds; designed with Manning's equation and permissible velocity for the grass (about 1.5 to 2.5 metres per second for good cover, less for weak cover). <b>Diversion drains</b> keep runoff away from cropped or critical areas.</li>
+ </ul></li>
+<li><b>Gully control:</b> the <b>principle</b> is to reduce runoff upstream with vegetation and diversions, then stabilise the gully head and bed with structures, then plant. <b>Temporary structures</b>: brushwood, loose stone, woven wire check dams. <b>Permanent structures:</b> <i>drop spillway</i> (a vertical drop with a stilling basin), <i>drop inlet spillway</i> (water drops through a box inlet and flows in a pipe below the embankment), <i>chute spillway</i> (a steep open channel with an inlet, a chute and an energy dissipator at the foot), and earthen <b>check dams</b> and gully plugs. <b>Design:</b> the spillway needs capacity for the design flood, an <b>energy dissipator</b> (stilling basin), cut-off walls to stop undercutting, and freeboard. <b>Ravine</b> reclamation combines these with afforestation.</li>
+<li><b>Stream bank protection:</b> <b>revetments</b> (stone, concrete), <b>spurs (groynes)</b> that push the current away, <b>vegetative</b> cover, and <b>river training</b> works.</li>
+<li><b>Earthen dams and farm ponds</b> store runoff for irrigation and recharge; their design includes an <b>embankment</b> with a core or cut-off, a side slope of about 2 : 1 (upstream 2.5 : 1 or flatter), freeboard, and a <b>spillway</b> to pass floods safely (a dam must never be overtopped).</li>
+</ul>
+<h3>9.4 Wind erosion</h3>
+<ul>
+<li>It is serious in dry, windy places with loose, dry, bare, finely divided soil. Three ways of movement: <b>saltation</b> (hopping grains, the biggest share, about half or more), <b>surface creep</b> (rolling of large grains) and <b>suspension</b> (dust carried far). Wind must exceed a <b>threshold velocity</b> to start moving soil.</li>
+<li><b>Control:</b> keep the soil damp and covered (stubble mulch, cover crops), make it rough and cloddy (ridges across the wind), reduce wind speed with <b>shelterbelts and windbreaks</b> (trees in rows across the wind; protection extends to about 10 to 20 times the height), strip cropping, and fix <b>sand dunes</b> with grass and sand fences. The <b>wind erosion equation</b> (Woodruff and Siddoway) uses soil erodibility, ridge roughness, climate, field length along the wind, and vegetation cover.</li>
+</ul>
+<h3>9.5 Other water topics</h3>
+<ul>
+<li><b>Water harvesting</b> collects rain from a catchment and stores it: farm ponds, <i>nala bunds</i>, check dams, percolation tanks, <i>johads</i>, roof-water collection. <b>Water quality:</b> irrigation water is judged by salinity, sodium hazard (SAR) and residual sodium carbonate; <b>pollution</b> sources are fertilisers, pesticides, effluents and sewage.</li>
+</ul>
+<p class="note"><b>Source:</b> ICAR e-course, <i>Soil and Water Conservation Engineering</i> (32 lessons) and <i>Soil and Water Conservation Structures</i> (outlines). I read the lesson lists and wrote the explanations from standard textbooks.</p>
+
+<h2 id="dry">10. Dry-land farming and soil moisture</h2>
+<div class="what"><b>What it does:</b> explains how to grow crops with little and uncertain rain by saving soil water and choosing crops and methods to suit it.</div>
+<ul>
+<li><b>Kinds of rain-dependent farming</b> (common classification by yearly rain): <b>dry farming</b> below about 500 millimetres (crops grown with moisture-saving methods; some years fail); <b>dryland farming</b> 500 to 750 millimetres; <b>rainfed farming</b> above 750 millimetres (enough rain, the problem is distribution). Check the limits in your own book since they vary by source. About 55 percent of India's cultivated area is rainfed.</li>
+<li><b>Problems:</b> low and uncertain rain, dry spells within the season, runoff and erosion, low fertility and organic matter, and surface crusts.</li>
+<li><b>Moisture conservation:</b> <b>contour bunding and farming</b>; <b>compartmental bunding</b> (small bunds across the field); <b>tied ridges</b> (ridges with cross ties that hold water in furrows); <b>broad bed and furrow</b>; <b>mulching</b> (straw, plastic, or a <b>dust mulch</b> from shallow tillage that cuts capillary loss); <b>weed control</b>; <b>anti-transpirants</b>; <b>windbreaks</b>; <b>summer ploughing</b> to open the soil for rain; <b>fallowing</b> in dry regions to store water for a crop in the next year; and <b>farm ponds</b> for <b>supplemental (life-saving) irrigation</b> at critical stages.</li>
+<li><b>Crop planning:</b> short-duration, drought-tolerant crops (millets, pulses, oilseeds, such as pearl millet, sorghum, pigeon pea, green gram, castor, groundnut), early sowing with the onset of rain, <b>contingency plans</b> for late or failed rain, wider spacing, and reduced plant population in dry years. <b>Drought escape</b> (short crop finishes before drought), <b>avoidance</b> (deep roots, waxy leaves), and <b>tolerance</b> are three ways crops cope.</li>
+<li><b>Watershed approach:</b> treat the whole catchment from ridge to valley: first the upper (forest and grass), then slopes (bunds and terraces), then drainage lines (check dams), so that water and soil are used on the spot.</li>
+<li><b>Soil moisture measurement:</b> <b>gravimetric</b> (weigh, oven dry at 105 degrees Celsius, weigh again; direct and accurate); <b>tensiometer</b> (a water-filled tube with a porous cup that reads soil suction; works to about 0.8 bar); <b>gypsum block</b> (electrical resistance); <b>neutron probe</b> (counts slowed neutrons, which depends on hydrogen in water); <b>time domain reflectometry</b>; <b>pressure plate</b> apparatus for the water content at fixed suctions.</li>
+</ul>
+<p class="note"><b>Source:</b> the Indian Council of Agricultural Research dryland farming material (the unit is in the syllabus under agronomy and soil conservation). Written from standard textbooks.</p>
+
+<p class="note">These theory notes are an unofficial study aid, built from the ICAR e-course books named under each unit and from standard textbooks, rewritten in my own words. Figures are typical values and differ a little between books. Always follow the official notices at bpsc.bihar.gov.in.</p>
+</main></body></html>
