@@ -75,6 +75,20 @@ footer{max-width:860px;margin:0 auto;padding:6px 14px 30px}
 </div>
 </section>
 
+<section id="notes">
+<div class="card">
+<h2>Detailed notes: Paper 1 and Paper 2</h2>
+<div class="what"><b>In one line:</b> topic-by-topic notes in simple English, with diagrams, worked numerical examples in the style of the Graduate Aptitude Test in Engineering, and practice questions. Each opens as a web page and also downloads as a PDF.</div>
+<h3>Paper 1: soil and water</h3>
+<p>Fluid flow, soil mechanics, irrigation, drainage and salty soils, groundwater and wells, surveying, beams and trusses, hydrology, erosion control, dry-land farming.</p>
+<ul><li><a href="paper1.html">Read Paper 1 notes</a></li><li><a href="Agricultural-Engineering-Paper-1-Notes.pdf">Download Paper 1 notes (PDF)</a></li></ul>
+<h3>Paper 2: machines, energy and processing</h3>
+<p>Mechanics and heat, engines, tractors, renewable energy, workshop, farm machines, machinery cost, grain storage and drying, food processing, dairy and cooling, heat transfer, food standards, farm structures.</p>
+<ul><li><a href="paper2.html">Read Paper 2 notes</a></li><li><a href="Agricultural-Engineering-Paper-2-Notes.pdf">Download Paper 2 notes (PDF)</a></li></ul>
+<div class="warn">The numerical examples use my own numbers. The real Graduate Aptitude Test in Engineering past papers are on the official test website. Some figures vary between textbooks, so check key numbers against a standard book.</div>
+</div>
+</section>
+
 <section id="eng">
 <div class="card">
 <h2>Agricultural Engineering</h2>
@@ -175,7 +189,7 @@ function L(c,t){return c?'<a href="'+B+c+'.pdf">'+t+'</a>':'Not listed'}
 var h='<table><tr><th>Paper</th><th>Question paper</th><th>First key</th><th>Provisional key</th><th>Final key</th></tr>';
 P.forEach(function(r){h+='<tr><td>'+r[0]+'</td><td>'+L(r[1],'Open')+'</td><td>'+L(r[2],'Open')+'</td><td>'+L(r[3],'Open')+'</td><td>'+L(r[4],'Open')+'</td></tr>'});
 document.getElementById('ptable').innerHTML=h+'</table>';
-var T=[["overview","Overview"],["eng","Agricultural Engineering"],["gk","General Knowledge"],["hindi","General Hindi"],["papers","Past papers"]];
+var T=[["overview","Overview"],["notes","Detailed notes"],["eng","Agricultural Engineering"],["gk","General Knowledge"],["hindi","General Hindi"],["papers","Past papers"]];
 var nav=document.getElementById('nav');
 T.forEach(function(t){var a=document.createElement('a');a.href='#'+t[0];a.textContent=t[1];nav.appendChild(a)});
 function show(){var id=location.hash.slice(1)||'overview';if(!document.getElementById(id))id='overview';

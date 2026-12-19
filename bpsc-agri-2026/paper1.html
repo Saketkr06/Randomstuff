@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agricultural Engineering Paper 1 Notes: Soil and Water</title>
+<link rel="stylesheet" href="notes.css"></head><body>
+<div class="top"><h1>Agricultural Engineering, Paper 1: Soil and Water</h1>
+<p>Detailed notes in simple English. Bihar Agriculture Assistant Director, Advertisement 17 of 2026. <a href="index.html">Back to the main page</a></p></div>
+<main>
+
+<div class="what"><b>How to use these notes.</b> Each topic starts with one line saying what the topic does. Then come the key ideas, formulas in words, and numbers worth remembering. Boxes marked "Seen in 2024" show topics that I could see in the 2024 papers I sampled. Boxes marked "Practice link" point to the kind of calculation that the Graduate Aptitude Test in Engineering (Agricultural Engineering) asks. Practice questions at the end are also my own. Each topic ends with worked numerical examples in the style of the Graduate Aptitude Test in Engineering. The numbers are my own and the solutions are step by step; they are not copied from the real past papers, which belong to the Indian Institutes of Technology.</div>
+
+<div class="tip"><b>Plan for the exam.</b> The 2024 booklets had 100 questions in 2 hours, so you get about 72 seconds per question. The 2026 advertisement says 1/3 mark is cut for each wrong answer, so skip a question rather than guess blindly when you can rule out nothing. In the pages I sampled, most questions asked for facts, definitions and formulas, with only a few short calculations. Learn the "numbers to remember" boxes first.</div>
+
+<p class="toc"><b>Topics:</b>
+<a href="#fluid">1 Fluid flow</a><a href="#soil">2 Soil mechanics</a><a href="#irr">3 Irrigation</a><a href="#drain">4 Drainage and salty soils</a><a href="#gw">5 Groundwater and wells</a><a href="#survey">6 Surveying</a><a href="#struct">7 Forces, beams, trusses</a><a href="#hydro">8 Hydrology</a><a href="#erosion">9 Erosion control</a><a href="#dry">10 Dry-land farming</a><a href="#prac">Practice questions</a></p>
+
+<h2 id="fluid">1. Fluid flow and hydraulics</h2>
+<div class="what"><b>What it does:</b> explains how water moves in pipes and open channels, and how pumps and measuring devices work. Every irrigation design starts here.</div>
+
+<h3>Basic ideas</h3>
+<ul>
+<li><b>Pressure</b> at depth h in still water = density × gravity × h. Pressure acts equally in all directions. Atmospheric pressure is about 101.3 kilopascals, or 10.33 metres of water.</li>
+<li><b>Continuity:</b> what flows in equals what flows out. Discharge = area × velocity. If a pipe narrows, the water speeds up.</li>
+<li><b>Bernoulli's equation</b> (energy per unit weight stays constant along a flow line when there is no loss): pressure head + velocity head + elevation head = constant. Pressure head = pressure ÷ (density × gravity). Velocity head = velocity² ÷ (2 × gravity).</li>
+<li><b>Real flow loses energy</b> to friction, so the energy line slopes down. The hydraulic grade line sits below it by the velocity head.</li>
+</ul>
+<div class="fig"><svg viewBox="0 0 560 250" width="560" role="img" aria-label="Energy line and hydraulic grade line along a pipe">
+<rect x="0" y="0" width="560" height="250" fill="#fff"/>
+<line x1="40" y1="30" x2="520" y2="75" stroke="#c62828" stroke-width="2.5"/><text x="300" y="38" font-size="13" fill="#c62828">Energy line (drops because of friction)</text>
+<line x1="40" y1="70" x2="520" y2="118" stroke="#1565c0" stroke-width="2.5" stroke-dasharray="6 4"/><text x="300" y="112" font-size="13" fill="#1565c0">Hydraulic grade line</text>
+<line x1="40" y1="30" x2="40" y2="70" stroke="#555"/><text x="46" y="55" font-size="12">velocity head</text>
+<rect x="40" y="150" width="480" height="16" fill="#90caf9" stroke="#1565c0"/><text x="230" y="163" font-size="12">pipe centre line</text>
+<line x1="20" y1="215" x2="540" y2="215" stroke="#795548" stroke-width="3"/><text x="230" y="238" font-size="12" fill="#795548">datum (reference level)</text>
+<line x1="500" y1="118" x2="500" y2="150" stroke="#555"/><text x="430" y="140" font-size="12">pressure head</text>
+<line x1="70" y1="166" x2="70" y2="215" stroke="#555"/><text x="76" y="195" font-size="12">elevation head</text>
+</svg><p>Figure 1. Energy line and hydraulic grade line. Each is the sum of the heads shown.</p></div>
+
+<h3>Type of flow</h3>
+<ul>
+<li><b>Reynolds number</b> = (density × velocity × pipe diameter) ÷ viscosity. It tells whether flow is smooth or mixed up. In a pipe: below 2000 is laminar (smooth layers), above about 4000 is turbulent, in between is unstable.</li>
+<li>Steady flow: values at a point do not change with time. Uniform flow: values do not change along the path.</li>
+</ul>
+
+<h3>Losses in pipes</h3>
+<ul>
+<li><b>Darcy-Weisbach:</b> friction head loss = friction factor × (length ÷ diameter) × velocity² ÷ (2 × gravity). For laminar flow the friction factor = 64 ÷ Reynolds number.</li>
+<li><b>Hazen-Williams</b> is the common empirical formula for water in pipes; a higher roughness coefficient means a smoother pipe.</li>
+<li><b>Minor losses</b> (sudden enlargement, contraction, bends, valves) = a coefficient × velocity² ÷ (2 × gravity).</li>
+<li>Pipes in series: same discharge, losses add. Pipes in parallel: same head loss, discharges add.</li>
+</ul>
+
+<h3>Open channel flow</h3>
+<ul>
+<li><b>Hydraulic radius</b> = wetted area ÷ wetted perimeter.</li>
+<li><b>Manning's equation:</b> velocity = (1 ÷ roughness coefficient) × hydraulic radius^(2/3) × slope^(1/2). <b>Chezy's equation:</b> velocity = Chezy coefficient × √(hydraulic radius × slope).</li>
+<li><b>Froude number</b> = velocity ÷ √(gravity × hydraulic depth). Less than 1 is subcritical (slow, deep), equal to 1 is critical, more than 1 is supercritical (fast, shallow).</li>
+<li>For a rectangular channel, critical depth = (discharge per unit width² ÷ gravity)^(1/3).</li>
+<li><b>Hydraulic jump:</b> a sudden change from supercritical to subcritical flow with a large energy loss. Used to dissipate energy below spillways.</li>
+<li><b>Best hydraulic section:</b> the shape carrying the most water for a given area. Rectangular: width = 2 × depth. Trapezoidal: half of a regular hexagon.</li>
+</ul>
+
+<h3>Measuring flow</h3>
+<table><tr><th>Device</th><th>Used for</th><th>Key point</th></tr>
+<tr><td>Venturimeter</td><td>Flow in a pipe</td><td>Narrow throat lowers the pressure; the pressure difference gives the discharge. Very little energy loss.</td></tr>
+<tr><td>Orifice meter</td><td>Flow in a pipe</td><td>Cheaper than a venturimeter but loses more energy.</td></tr>
+<tr><td>Pitot tube</td><td>Velocity at a point</td><td>Measures stagnation pressure minus static pressure.</td></tr>
+<tr><td>Rectangular sharp-crested weir</td><td>Open channel</td><td>Discharge = (2/3) × coefficient of discharge × √(2 × gravity) × length × head^(3/2).</td></tr>
+<tr><td>Triangular (V-notch) weir</td><td>Small flows</td><td>Discharge varies as head^(5/2). Accurate for small discharges.</td></tr>
+<tr><td>Trapezoidal (Cipolletti) weir</td><td>Canals</td><td>Sides slope 1 horizontal to 4 vertical, which cancels the end contraction.</td></tr>
+<tr><td>Parshall flume</td><td>Irrigation channels</td><td>Works with small head loss and does not block with silt.</td></tr>
+<tr><td>Current meter</td><td>Rivers</td><td>Velocity at points; multiply by area.</td></tr></table>
+
+<h3>Pumps</h3>
+<ul>
+<li><b>Centrifugal pump:</b> a spinning impeller throws water outward; best for large flow at low or medium head. <b>Reciprocating pump:</b> a piston pushes fixed volumes; for small flow at high head. <b>Submersible and turbine pumps:</b> used in deep wells.</li>
+<li><b>Priming:</b> filling the pump casing with water before start, because a centrifugal pump cannot lift air.</li>
+<li><b>Cavitation:</b> vapour bubbles form when pressure falls below the vapour pressure, then collapse and damage the impeller. Avoid it by keeping the suction lift small and the net positive suction head available greater than the net positive suction head required.</li>
+<li><b>Power:</b> water power in kilowatts = density × gravity × discharge × total head ÷ 1000. Divide by pump efficiency to get the shaft power.</li>
+<li><b>Affinity laws</b> (same pump, speed changed): discharge varies with speed, head varies with speed², power varies with speed³.</li>
+<li><b>Specific speed</b> compares pump shapes: low for high-head radial pumps, high for axial flow pumps.</li>
+</ul>
+
+<div class="seen"><b>Practice link:</b> expect questions that ask for Reynolds number type, laminar friction factor, which weir suits small flow, what causes cavitation, and the effect of speed change on pump power.</div>
+
+<div class="ex"><h3>Worked numerical examples in the style of the Graduate Aptitude Test in Engineering: fluid flow</h3><p class="q">Example 1. A pipe narrows from 300 mm to 150 mm diameter. Velocity in the larger pipe is 1.2 m/s. Find the velocity in the smaller pipe and the discharge.</p><p class="s">Continuity: velocity × area is constant. Velocity in the small pipe = 1.2 × (300 ÷ 150)² = 4.8 m/s. Discharge = (π ÷ 4) × 0.3² × 1.2 = 0.0707 × 1.2 = 0.0848 m³/s.</p><p class="q">Example 2. Water flows through a 0.1 m pipe, 200 m long, at 2 m/s. The friction factor is 0.02. Find the head loss.</p><p class="s">Darcy-Weisbach: head loss = f × L × V² ÷ (2 × g × D) = 0.02 × 200 × 4 ÷ (2 × 9.81 × 0.1) = 16 ÷ 1.962 = 8.16 m.</p><p class="q">Example 3. A pump lifts 0.02 m³/s through a total head of 30 m. Pump efficiency is 70 percent and motor efficiency is 90 percent. Find the electrical input power.</p><p class="s">Water power = 1000 × 9.81 × 0.02 × 30 = 5886 W = 5.89 kW. Shaft power = 5.89 ÷ 0.70 = 8.41 kW. Motor input = 8.41 ÷ 0.90 = 9.34 kW.</p><p class="q">Example 4. A pump turns at 1450 turns per minute and takes 20 kW. The speed is raised to 1740 turns per minute. Find the new power.</p><p class="s">Affinity law: power varies with speed³. Ratio = 1740 ÷ 1450 = 1.2. New power = 20 × 1.2³ = 20 × 1.728 = 34.6 kW. (Discharge rises 20 percent and head 44 percent.)</p><p class="q">Example 5. A rectangular sharp-crested weir is 2 m long and the head is 0.3 m. Find the discharge for a coefficient of discharge of 0.62.</p><p class="s">Q = (2/3) × Cd × √(2g) × L × H^1.5 = 0.6667 × 0.62 × 4.429 × 2 × 0.1643 = 0.60 m³/s.</p><p class="q">Example 6. In a rectangular channel the discharge per metre width is 2 m²/s. Find the critical depth and critical velocity.</p><p class="s">Critical depth = (q² ÷ g)^(1/3) = (4 ÷ 9.81)^(1/3) = 0.742 m. Critical velocity = √(g × depth) = √(9.81 × 0.742) = 2.70 m/s. Check: 0.742 × 2.70 = 2.0 m²/s.</p></div>
+
+<h2 id="soil">2. Soil properties and soil mechanics</h2>
+<div class="what"><b>What it does:</b> describes what soil is made of and how strong, tight or squeezable it is. This decides how water moves in soil and whether a bank, bund or earth dam stays stable.</div>
+
+<h3>Soil as three parts</h3>
+<div class="fig"><svg viewBox="0 0 520 230" width="520" role="img" aria-label="Soil three phase diagram">
+<rect x="0" y="0" width="520" height="230" fill="#fff"/>
+<rect x="60" y="20" width="110" height="40" fill="#e3f2fd" stroke="#555"/><text x="84" y="45" font-size="13">Air</text>
+<rect x="60" y="60" width="110" height="50" fill="#64b5f6" stroke="#555"/><text x="84" y="90" font-size="13">Water</text>
+<rect x="60" y="110" width="110" height="90" fill="#a1887f" stroke="#555"/><text x="84" y="160" font-size="13">Solids</text>
+<text x="180" y="45" font-size="12">volume of air</text><text x="180" y="90" font-size="12">volume of water</text><text x="180" y="160" font-size="12">volume of solids</text>
+<line x1="50" y1="20" x2="50" y2="110" stroke="#c62828"/><text x="2" y="68" font-size="12" fill="#c62828">voids</text>
+<line x1="50" y1="20" x2="50" y2="200" stroke="#2e7d32" stroke-dasharray="3 3" transform="translate(-14 0)"/><text x="0" y="212" font-size="12" fill="#2e7d32">total volume</text>
+<text x="300" y="60" font-size="13">void ratio = voids ÷ solids</text>
+<text x="300" y="85" font-size="13">porosity = voids ÷ total volume</text>
+<text x="300" y="110" font-size="13">degree of saturation = water ÷ voids</text>
+<text x="300" y="135" font-size="13">water content = weight of water ÷ weight of solids</text>
+</svg><p>Figure 2. Three-part (solid, water, air) diagram of soil.</p></div>
+
+<h3>Key relations</h3>
+<ul>
+<li>Porosity = void ratio ÷ (1 + void ratio).</li>
+<li>Void ratio × degree of saturation = water content × specific gravity of solids.</li>
+<li>Dry unit weight = specific gravity of solids × unit weight of water ÷ (1 + void ratio).</li>
+<li>Saturated unit weight = (specific gravity + void ratio) × unit weight of water ÷ (1 + void ratio).</li>
+<li>Submerged unit weight = saturated unit weight − unit weight of water (about 9.81 kilonewtons per cubic metre).</li>
+<li><b>Bulk density</b> of mineral soil: 1.1 to 1.6 grams per cubic centimetre. Particle density: about 2.65. Porosity of sand is 35 to 50 percent and clay 40 to 60 percent.</li>
+</ul>
+
+<h3>Particle size and texture</h3>
+<ul>
+<li>Size limits (United States Department of Agriculture): clay below 0.002 mm, silt 0.002 to 0.05 mm, sand 0.05 to 2 mm. The Indian Standard puts the silt-sand break at 0.075 mm.</li>
+<li><b>Stokes' law:</b> a particle settles at a speed proportional to its diameter squared. This is the basis of the hydrometer and pipette methods. Sieves are used for sand and gravel.</li>
+<li><b>Uniformity coefficient</b> = D60 ÷ D10 (the diameters below which 60 and 10 percent of the soil passes). A larger value means well graded. Coefficient of curvature = D30² ÷ (D10 × D60); well graded soil has it between 1 and 3.</li>
+</ul>
+
+<h3>Consistency limits (Atterberg limits)</h3>
+<ul>
+<li>As water increases, soil goes from solid → semi-solid → plastic → liquid. The water contents at the changes are the <b>shrinkage limit</b>, <b>plastic limit</b> and <b>liquid limit</b>.</li>
+<li>Plasticity index = liquid limit − plastic limit. Liquidity index = (natural water content − plastic limit) ÷ plasticity index.</li>
+<li>Liquid limit is found with the Casagrande cup (25 blows) or the cone penetrometer. Plastic limit: roll a thread to 3 mm until it crumbles.</li>
+</ul>
+
+<h3>Water in soil</h3>
+<ul>
+<li><b>Darcy's law:</b> velocity = permeability × hydraulic gradient. Discharge = permeability × gradient × area.</li>
+<li>Permeability is found by the <b>constant head test</b> (sand) or <b>falling head test</b> (clay).</li>
+<li>Typical permeability: gravel above 1 cm per second, sand 10⁻² to 10⁻³, silt 10⁻⁴ to 10⁻⁶, clay below 10⁻⁷ centimetres per second.</li>
+<li><b>Capillary rise</b> is higher in finer soil (inversely proportional to pore size).</li>
+<li><b>Effective stress</b> = total stress − pore water pressure. Soil strength and settlement depend on effective stress.</li>
+</ul>
+
+<h3>Strength, pressure and compaction</h3>
+<ul>
+<li><b>Mohr-Coulomb:</b> shear strength = cohesion + effective normal stress × tangent of friction angle. Sand has zero cohesion; saturated clay tested quickly has zero friction angle.</li>
+<li>Tests: direct shear, triaxial, unconfined compression, vane shear.</li>
+<li><b>Rankine earth pressure:</b> active coefficient = (1 − sin φ) ÷ (1 + sin φ); passive coefficient is its inverse; at rest ≈ 1 − sin φ. Active pressure is the smallest, passive the largest.</li>
+<li><b>Consolidation:</b> slow squeezing out of water from clay under load. Time for consolidation grows with the square of the drainage path length, so double drainage cuts the time to a quarter.</li>
+<li><b>Compaction</b> (Proctor test): at a given effort, dry density first rises then falls with water content. The peak is the maximum dry density at the optimum water content. More effort gives higher density at lower optimum water.</li>
+<li><b>Slope stability:</b> factor of safety = resisting strength ÷ driving force; a value above about 1.5 is usually wanted for permanent slopes. Sudden drawdown of a reservoir is the critical case for the upstream face of an earth dam.</li>
+<li><b>Bearing capacity</b> (Terzaghi) rises with cohesion, depth of footing and width of footing; a rising water table lowers it.</li>
+</ul>
+<div class="seen"><b>Practice link:</b> expect questions on Atterberg limits, Darcy's law, effective stress, compaction curve, and Rankine pressure. Also learn the three-part diagram relations in this section, because the Graduate Aptitude Test in Engineering uses them in numerical questions.</div>
+
+<div class="ex"><h3>Worked numerical examples in the style of the Graduate Aptitude Test in Engineering: soil mechanics</h3><p class="q">Example 1. A soil sample has wet mass 200 g, oven-dry mass 170 g and volume 100 cm³. Specific gravity of solids is 2.65. Find water content, dry density, void ratio, porosity and degree of saturation.</p><p class="s">Water content = 30 ÷ 170 = 17.6 percent. Dry density = 170 ÷ 100 = 1.70 g/cm³. Void ratio = 2.65 ÷ 1.70 − 1 = 0.559. Porosity = 0.559 ÷ 1.559 = 0.358. Degree of saturation = (0.176 × 2.65) ÷ 0.559 = 0.837, or 83.7 percent.</p><p class="q">Example 2. Liquid limit 48 percent, plastic limit 22 percent, natural water content 30 percent. Find the plasticity index and liquidity index.</p><p class="s">Plasticity index = 48 − 22 = 26. Liquidity index = (30 − 22) ÷ 26 = 0.31 (the soil is in the plastic state, nearer the plastic limit).</p><p class="q">Example 3. Constant head test: sample length 15 cm, area 50 cm², head 30 cm, 120 cm³ collects in 60 s. Find permeability.</p><p class="s">k = Q × L ÷ (A × h × t) = 120 × 15 ÷ (50 × 30 × 60) = 1800 ÷ 90,000 = 0.02 cm/s.</p><p class="q">Example 4. Falling head test: standpipe area 1 cm², sample area 20 cm², length 10 cm. The head falls from 60 cm to 30 cm in 200 s. Find permeability.</p><p class="s">k = (a × L ÷ (A × t)) × ln(h₁ ÷ h₂) = (1 × 10 ÷ (20 × 200)) × ln 2 = 0.0025 × 0.693 = 1.73 × 10⁻³ cm/s.</p><p class="q">Example 5. A 5 m layer of saturated clay (saturated unit weight 19 kN/m³) lies under the water table at the ground surface. Find the effective vertical stress at 5 m.</p><p class="s">Total stress = 19 × 5 = 95 kPa. Pore pressure = 9.81 × 5 = 49.05 kPa. Effective stress = 95 − 49.05 = 45.95 kPa.</p><p class="q">Example 6. A smooth vertical wall 4 m high retains dry sand of unit weight 18 kN/m³ and friction angle 30 degrees. Find the active force per metre of wall.</p><p class="s">Active coefficient = (1 − sin 30°) ÷ (1 + sin 30°) = 0.5 ÷ 1.5 = 1/3. Force = ½ × K × γ × H² = 0.5 × (1/3) × 18 × 16 = 48 kN per metre, acting at H ÷ 3 = 1.33 m above the base.</p><p class="q">Example 7. Cohesion 20 kPa and friction angle 25 degrees. Find the shear strength on a plane with effective normal stress 100 kPa.</p><p class="s">τ = c + σ′ × tan φ = 20 + 100 × 0.466 = 66.6 kPa.</p><p class="q">Example 8. A field test gives dry density 1.62 g/cm³ and the laboratory maximum dry density is 1.80 g/cm³. Find the relative compaction.</p><p class="s">1.62 ÷ 1.80 = 0.90, or 90 percent.</p></div>
+
+<h2 id="irr">3. Irrigation</h2>
+<div class="what"><b>What it does:</b> supplies the right amount of water to crops at the right time, with little waste. It is the largest topic in this paper.</div>
+
+<h3>Soil moisture constants</h3>
+<div class="fig"><svg viewBox="0 0 560 150" width="560" role="img" aria-label="Soil moisture levels">
+<rect x="20" y="30" width="520" height="40" fill="#fff" stroke="#555"/>
+<rect x="20" y="30" width="130" height="40" fill="#efebe9"/><rect x="150" y="30" width="230" height="40" fill="#81c784"/><rect x="380" y="30" width="160" height="40" fill="#64b5f6"/>
+<text x="38" y="55" font-size="13">Unavailable</text><text x="205" y="55" font-size="13">Available water</text><text x="410" y="55" font-size="13">Drains away</text>
+<line x1="150" y1="25" x2="150" y2="110" stroke="#c62828" stroke-width="2"/><text x="60" y="102" font-size="12" fill="#c62828">Permanent wilting point</text><text x="60" y="118" font-size="12" fill="#c62828">(about 15 bar suction)</text>
+<line x1="380" y1="25" x2="380" y2="110" stroke="#1565c0" stroke-width="2"/><text x="320" y="102" font-size="12" fill="#1565c0">Field capacity</text><text x="320" y="118" font-size="12" fill="#1565c0">(about 1/3 bar)</text>
+<text x="20" y="20" font-size="12">dry →</text><text x="480" y="20" font-size="12">→ wet (saturation)</text>
+</svg><p>Figure 3. Water held by soil. Plants use water between field capacity and permanent wilting point.</p></div>
+<ul>
+<li><b>Saturation:</b> all pores full. <b>Field capacity:</b> water left after free drainage stops (about 2 to 3 days after wetting). <b>Permanent wilting point:</b> plant cannot take more and wilts for good. <b>Available water</b> = field capacity − permanent wilting point.</li>
+<li>Sandy soil holds roughly 5 to 10 percent available water by volume and loam about 15 to 20 percent. Clay holds the most water in total but holds much of it too tightly for plants.</li>
+<li><b>Readily available water</b> is the part plants take easily, usually 50 percent of available water for most crops.</li>
+<li><b>Measuring soil moisture:</b> oven-drying (gravimetric, the standard), tensiometer (suction, range 0 to about 80 kilopascals), gypsum block, neutron probe, time domain reflectometry, pressure plate (for the retention curve).</li>
+<li><b>Depth of water to apply</b> = (field capacity − current moisture) ÷ 100 × bulk density ÷ density of water × root depth.</li>
+<li>Irrigation interval = readily available water depth ÷ daily crop water use.</li>
+</ul>
+
+<h3>Crop water need</h3>
+<ul>
+<li><b>Evapotranspiration:</b> water lost by soil evaporation plus plant transpiration. <b>Consumptive use</b> is nearly the same thing.</li>
+<li><b>Crop water use</b> = crop coefficient × reference evapotranspiration.</li>
+<li>Reference evapotranspiration methods: <b>Penman-Monteith</b> (the standard recommended by the Food and Agriculture Organization), Blaney-Criddle (temperature based), Hargreaves, and <b>pan evaporation</b> (reference value = pan coefficient × pan evaporation; the Class A pan uses about 0.7 to 0.8).</li>
+<li>Crop water requirement = crop water use + losses; <b>net irrigation requirement</b> = crop water use − effective rainfall − soil water contribution. <b>Gross</b> requirement = net ÷ application efficiency.</li>
+<li><b>Critical growth stages</b> (water stress hurts most): wheat – crown root initiation, flowering and grain filling; rice – tillering, panicle initiation, flowering; maize – tasselling and silking.</li>
+</ul>
+
+<h3>Duty and delta</h3>
+<ul>
+<li><b>Duty</b> = area irrigated per unit discharge (hectares per cubic metre per second). <b>Delta</b> = total depth of water a crop needs over its base period.</li>
+<li><b>Delta = 8.64 × base period in days ÷ duty</b> (delta in metres, duty in hectares per cubic metre per second).</li>
+<li>Duty is higher at the field than at the canal head, because of conveyance losses.</li>
+</ul>
+
+<h3>Efficiencies</h3>
+<table><tr><th>Name</th><th>Meaning</th></tr>
+<tr><td>Conveyance efficiency</td><td>Water delivered to the field ÷ water released at the head.</td></tr>
+<tr><td>Application efficiency</td><td>Water stored in the root zone ÷ water delivered to the field.</td></tr>
+<tr><td>Storage efficiency</td><td>Water stored in the root zone ÷ water needed to fill it.</td></tr>
+<tr><td>Distribution (uniformity) efficiency</td><td>How evenly water is spread. Christiansen's uniformity coefficient = 1 − (average absolute deviation ÷ mean depth).</td></tr>
+<tr><td>Project efficiency</td><td>Conveyance × application (roughly) across the whole project.</td></tr></table>
+<p>Rough values: surface irrigation 40 to 60 percent, sprinkler 70 to 80, drip 85 to 95.</p>
+
+<h3>Infiltration</h3>
+<ul>
+<li><b>Infiltration rate</b> falls with time and settles to a constant. Measured with a <b>double-ring infiltrometer</b>.</li>
+<li><b>Kostiakov:</b> cumulative infiltration = a × time^b (or rate = a × b × time^(b−1)). <b>Horton:</b> rate = final rate + (initial − final) × e^(−k × time). <b>Philip's equation</b> also appears.</li>
+</ul>
+
+<h3>Surface irrigation</h3>
+<ul>
+<li><b>Border strip:</b> long strips divided by low ridges; suits close-growing crops like wheat and fodder on gentle uniform slopes.</li>
+<li><b>Check basin:</b> level plots enclosed by bunds; suits rice and orchards; needs very small land slope.</li>
+<li><b>Furrow:</b> water runs in small channels between crop rows; suits row crops like maize, cotton, sugarcane and vegetables. Water wets only part of the surface, so evaporation is less.</li>
+<li><b>Basin for trees:</b> ring basin around each tree.</li>
+<li><b>Flooding</b> and <b>wild flooding</b> are the least efficient.</li>
+<li>Advance time, recession time and opportunity time decide how deep the water enters at each point. A long run on a flat slope gives uneven wetting.</li>
+</ul>
+
+<h3>Sprinkler irrigation</h3>
+<ul>
+<li>Pumped water leaves nozzles as spray, which falls like rain. Good for sandy soil, uneven land and frequent light irrigation. Not good in strong wind.</li>
+<li>The <b>application rate must be less than the soil's infiltration rate</b>, or water will run off.</li>
+<li>Pressure needed: 200 to 400 kilopascals for the usual rotating sprinkler. Lateral spacing is commonly kept near 65 percent of the wetted diameter in light wind, and 60 percent or less in stronger wind, for good uniformity.</li>
+<li>Parts: pump, main and lateral pipes, risers, sprinkler heads, couplers. Systems: portable, semi-portable, solid-set, centre pivot, rain gun.</li>
+<li>Uniformity is tested by placing catch cans on a grid.</li>
+</ul>
+
+<h3>Drip irrigation</h3>
+<ul>
+<li>Water drops slowly at each plant's root zone through emitters. Saves 30 to 60 percent water and allows fertiliser through the system (<b>fertigation</b>) using a venturi injector, fertiliser tank or pump.</li>
+<li>Parts in order: pump → filters (screen, sand or media, disc) → fertiliser injector → pressure regulator → main line → sub-main → laterals with emitters.</li>
+<li>Emitters give 2 to 16 litres per hour at about 100 kilopascals. Pressure compensating emitters keep the same discharge across a pressure range.</li>
+<li><b>Clogging</b> is the main problem, caused by silt, algae, and salts such as calcium carbonate and iron. Treat with filtration, chlorine for algae, and acid for scale.</li>
+<li>Emission uniformity indicates how even the emitter discharge is.</li>
+</ul>
+
+<h3>Canals and channels</h3>
+<ul>
+<li><b>Lining</b> cuts seepage loss and prevents waterlogging. Materials: concrete, brick, soil cement, plastic film (low density polyethylene) with a cover, bitumen.</li>
+<li><b>Kennedy's theory</b> for non-silting channels: critical velocity = 0.55 × critical velocity ratio × depth^0.64. <b>Lacey's regime theory</b>: velocity = (discharge × silt factor² ÷ 140)^(1/6); silt factor = 1.76 × √(particle size in mm); wetted perimeter = 4.75 × √discharge.</li>
+<li>Channel losses: seepage and evaporation. Types of canals by alignment: contour canal, ridge (watershed) canal, side-slope canal. A ridge canal can irrigate both sides.</li>
+<li><b>Canal structures:</b> headworks, weir or barrage, regulators, falls, cross-drainage works (aqueduct, siphon aqueduct, super-passage, level crossing, inlet and outlet), escapes, outlets (modules).</li>
+<li><b>Water-logging</b> is the rise of water table until the root zone becomes saturated.</li>
+</ul>
+<div class="seen"><b>Seen in 2024 and common in the Graduate Aptitude Test in Engineering:</b> field capacity and wilting point definitions, delta-duty relation, efficiencies, sprinkler design rule (application rate below infiltration rate), drip parts and clogging, Kennedy and Lacey formulas, and crop coefficient method.</div>
+
+<div class="ex"><h3>Worked numerical examples in the style of the Graduate Aptitude Test in Engineering: irrigation</h3><p class="q">Example 1. Field capacity 30 percent and wilting point 15 percent by volume, root zone 0.8 m, readily available fraction 50 percent, crop water use 5 mm per day, application efficiency 70 percent. Find the irrigation interval and the gross depth to apply.</p><p class="s">Total available water = (0.30 − 0.15) × 800 = 120 mm. Readily available = 60 mm. Interval = 60 ÷ 5 = 12 days. Net depth = 60 mm; gross = 60 ÷ 0.70 = 85.7 mm.</p><p class="q">Example 2. Reference evapotranspiration is 6 mm/day and crop coefficient 1.15. Find crop water use. A Class A pan gives 8 mm/day with pan coefficient 0.75. Find the reference value from the pan.</p><p class="s">Crop water use = 1.15 × 6 = 6.9 mm/day. Reference from pan = 0.75 × 8 = 6 mm/day.</p><p class="q">Example 3. Wheat has a base period of 120 days and a delta of 0.40 m. Find the duty. What discharge is needed at the canal head to irrigate 5000 ha?</p><p class="s">Delta = 8.64 × B ÷ D, so D = 8.64 × 120 ÷ 0.40 = 2592 ha per m³/s. Discharge = 5000 ÷ 2592 = 1.93 m³/s.</p><p class="q">Example 4. Water released at the canal head is 1.0 m³/s. 0.8 m³/s reaches the fields and 0.6 m³/s is stored in the root zone. Find the efficiencies.</p><p class="s">Conveyance = 0.8 ÷ 1.0 = 80 percent. Application = 0.6 ÷ 0.8 = 75 percent. Overall = 0.6 ÷ 1.0 = 60 percent.</p><p class="q">Example 5. A sprinkler gives 0.6 litre per second on a 12 m × 18 m spacing. The soil intake rate is 12 mm/h. Is the design safe? How long should it run to give 30 mm net at 75 percent efficiency?</p><p class="s">Application rate = 0.6 × 3.6 ÷ 216 m² = 2.16 m³/h ÷ 216 m² = 0.010 m/h = 10 mm/h, which is below 12 mm/h, so safe. Gross depth = 30 ÷ 0.75 = 40 mm. Time = 40 ÷ 10 = 4 hours.</p><p class="q">Example 6. A drip system has emitters of 4 litres per hour at 0.5 m spacing on laterals 1 m apart. Find the number of emitters and flow per hectare, the application rate, and the daily run time for 5 mm per day at 90 percent efficiency.</p><p class="s">Emitters per hectare = 10,000 ÷ (0.5 × 1) = 20,000. Flow = 20,000 × 4 = 80,000 L/h = 22.2 L/s. Application rate = 4 ÷ 0.5 = 8 mm/h. Gross need = 5 ÷ 0.9 = 5.56 mm. Time = 5.56 ÷ 8 = 0.69 h, about 42 minutes.</p><p class="q">Example 7. Design a Lacey regime channel for 30 m³/s with silt factor 1.0.</p><p class="s">Velocity = (Q × f² ÷ 140)^(1/6) = (30 ÷ 140)^(1/6) = 0.774 m/s. Area = 30 ÷ 0.774 = 38.8 m². Wetted perimeter = 4.75 × √30 = 26.0 m. Hydraulic radius = 38.8 ÷ 26.0 = 1.49 m, which agrees with 5 × V² ÷ (2 × f) = 1.50 m.</p><p class="q">Example 8. Horton's infiltration: initial rate 60 mm/h, final rate 10 mm/h, constant 0.5 per hour. Find the rate at 2 hours.</p><p class="s">f = 10 + (60 − 10) × e^(−0.5 × 2) = 10 + 50 × 0.368 = 28.4 mm/h.</p></div>
+
+<h2 id="drain">4. Drainage, land classes and problem soils</h2>
+<div class="what"><b>What it does:</b> removes extra water and salt from fields, and decides which land suits which use.</div>
+
+<h3>Drainage</h3>
+<ul>
+<li><b>Surface drainage:</b> shaping the land with field ditches, bedding, land levelling, and grassed waterways. <b>Subsurface drainage:</b> buried perforated pipes (clay tile, concrete or corrugated plastic) that lower the water table.</li>
+<li>Typical drain depth: 1.0 to 1.8 metres; spacing from 10 to 100 metres, wider in permeable soil, closer in tight clay.</li>
+<li><b>Hooghoudt's equation</b> (steady state, parallel drains): spacing² = (8 × permeability × equivalent depth × water table height above drains + 4 × permeability × height²) ÷ drainage rate.</li>
+<li><b>Drainage coefficient:</b> the depth of water removed per day, usually 5 to 15 millimetres per day for crops in humid areas.</li>
+<li>A <b>filter or envelope</b> of gravel or synthetic fabric around the pipe stops fine soil entering.</li>
+<li><b>Vertical drainage:</b> pumping from tube wells lowers the water table and also gives irrigation water.</li>
+</ul>
+
+<h3>Salt-affected soils</h3>
+<table><tr><th>Type</th><th>Electrical conductivity of the saturated extract (decisiemens per metre)</th><th>pH</th><th>Exchangeable sodium percentage</th></tr>
+<tr><td>Saline</td><td>above 4</td><td>below 8.5</td><td>below 15</td></tr>
+<tr><td>Sodic (alkali)</td><td>below 4</td><td>above 8.5</td><td>above 15</td></tr>
+<tr><td>Saline-sodic</td><td>above 4</td><td>variable (often below 8.5)</td><td>above 15</td></tr></table>
+<ul>
+<li><b>Saline soil:</b> reclaim by <b>leaching</b> with good water and good drainage.</li>
+<li><b>Sodic soil:</b> sodium blocks soil pores. Add <b>gypsum</b> (calcium replaces sodium), then leach. Pyrite and sulphur also work. Organic matter and green manure help.</li>
+<li><b>Leaching requirement</b> (Rhoades) = electrical conductivity of irrigation water ÷ (5 × tolerable electrical conductivity of the soil extract − electrical conductivity of irrigation water).</li>
+<li><b>Acidic soil:</b> pH below 6.5; treat with <b>lime</b>. Calcareous soils have free calcium carbonate.</li>
+<li>Residual sodium carbonate in irrigation water is harmful when above 2.5 milliequivalents per litre; sodium adsorption ratio shows the sodium hazard.</li>
+</ul>
+
+<h3>Land classification</h3>
+<ul>
+<li><b>Land capability classes (United States Department of Agriculture):</b> classes one to four can be cropped with increasing limits and need for care; classes five to eight are not suited to regular cropping (pasture, forest, wildlife, and class eight for scenery only).</li>
+<li><b>Land irrigability classification</b> rates land for irrigation using soil, topography and drainage. <b>Land use capability</b> and <b>land suitability</b> are the related terms.</li>
+<li><b>Land levelling</b> uses laser guided scrapers for accurate grade; cuts and fills are balanced by the plan-inspection or profile method.</li>
+</ul>
+
+<div class="ex"><h3>Worked numerical examples in the style of the Graduate Aptitude Test in Engineering: drainage and problem soils</h3><p class="q">Example 1. Parallel drains: permeability 1 m/day, equivalent depth 3 m, water table height above the drains at midspan 0.5 m, drainage rate 5 mm/day. Find the drain spacing by Hooghoudt's equation.</p><p class="s">L² = (8 × K × d × h + 4 × K × h²) ÷ q = (8 × 1 × 3 × 0.5 + 4 × 1 × 0.25) ÷ 0.005 = 13 ÷ 0.005 = 2600. L = 51 m.</p><p class="q">Example 2. Irrigation water has conductivity 1.2 dS/m and the crop tolerates 6 dS/m in the soil extract. The crop needs 600 mm net. Find the leaching requirement and the gross depth.</p><p class="s">LR = 1.2 ÷ (5 × 6 − 1.2) = 1.2 ÷ 28.8 = 0.042, or 4.2 percent. Gross depth = 600 ÷ (1 − 0.042) = 626 mm.</p><p class="q">Example 3. A sodic soil has cation exchange capacity 20 cmol per kg and exchangeable sodium 30 percent. The aim is 10 percent. Find the gypsum needed for the top 15 cm (bulk density 1.4 g/cm³, gypsum equivalent weight 86 g, pure gypsum).</p><p class="s">Sodium to replace = 20 percent of 20 = 4 cmol(+)/kg = 0.04 eq/kg. Gypsum = 0.04 × 86 = 3.44 g per kg of soil. Soil mass = 10,000 m² × 0.15 m × 1400 kg/m³ = 2.1 × 10⁶ kg. Gypsum = 3.44 × 2.1 × 10⁶ g = 7.2 tonnes per hectare.</p><p class="q">Example 4. A soil has saturation extract conductivity 6 dS/m, pH 8.2 and exchangeable sodium percentage 10. Classify it.</p><p class="s">Conductivity above 4, pH below 8.5 and sodium percentage below 15 means a saline soil (not sodic).</p></div>
+
+<h2 id="gw">5. Groundwater, wells and drilling</h2>
+<div class="what"><b>What it does:</b> explains how to find, lift and measure underground water.</div>
+<div class="fig"><svg viewBox="0 0 560 280" width="560" role="img" aria-label="Well in an unconfined and a confined aquifer">
+<rect x="0" y="0" width="560" height="280" fill="#fff"/>
+<rect x="20" y="40" width="520" height="30" fill="#c8e6c9"/><text x="30" y="60" font-size="12">Soil</text>
+<rect x="20" y="70" width="520" height="50" fill="#fff3e0" stroke="#ccc"/><text x="30" y="100" font-size="12">Unconfined aquifer (water table on top)</text>
+<rect x="20" y="120" width="520" height="30" fill="#8d6e63"/><text x="30" y="140" font-size="12" fill="#fff">Impermeable clay (aquitard)</text>
+<rect x="20" y="150" width="520" height="60" fill="#ffe0b2" stroke="#ccc"/><text x="30" y="185" font-size="12">Confined aquifer (under pressure)</text>
+<rect x="20" y="210" width="520" height="40" fill="#5d4037"/><text x="30" y="235" font-size="12" fill="#fff">Impermeable rock</text>
+<rect x="260" y="30" width="16" height="190" fill="#fff" stroke="#333"/>
+<path d="M20 82 Q250 82 262 100" stroke="#1565c0" stroke-width="2" fill="none" stroke-dasharray="4 3"/>
+<path d="M540 82 Q290 82 276 100" stroke="#1565c0" stroke-width="2" fill="none" stroke-dasharray="4 3"/>
+<text x="330" y="78" font-size="12" fill="#1565c0">water table with cone of depression</text>
+<line x1="20" y1="48" x2="540" y2="48" stroke="#c62828" stroke-dasharray="6 3"/><text x="330" y="44" font-size="12" fill="#c62828">piezometric level of the confined aquifer</text>
+</svg><p>Figure 4. Unconfined and confined aquifers with a pumping well.</p></div>
+<ul>
+<li><b>Aquifer:</b> rock or soil that stores and gives water (sand, gravel). <b>Aquitard:</b> weakly permeable layer. <b>Aquiclude:</b> practically impermeable layer. <b>Aquifuge:</b> neither holds nor passes water.</li>
+<li><b>Unconfined aquifer:</b> has a water table open to the air. <b>Confined aquifer:</b> sandwiched between tight layers; water rises above the top of the aquifer (artesian well if it flows out).</li>
+<li><b>Specific yield:</b> volume of water an unconfined aquifer gives per unit area per unit fall of water table (0.05 to 0.30). <b>Storage coefficient</b> of a confined aquifer is much smaller (10⁻⁵ to 10⁻³).</li>
+<li><b>Transmissivity</b> = permeability × aquifer thickness.</li>
+<li><b>Well discharge (steady, Thiem):</b> unconfined = π × permeability × (h₂² − h₁²) ÷ natural log (r₂ ÷ r₁); confined = 2 × π × permeability × thickness × (h₂ − h₁) ÷ natural log (r₂ ÷ r₁).</li>
+<li><b>Theis equation</b> is for unsteady flow. The <b>cone of depression</b> is the lowered water surface around a pumping well; the <b>radius of influence</b> is where drawdown becomes zero. <b>Specific capacity</b> = discharge ÷ drawdown. A <b>pumping test</b> finds aquifer properties; a <b>recovery test</b> measures the rise after stopping.</li>
+<li><b>Interference:</b> wells too close reduce each other's yield.</li>
+<li><b>Types of wells:</b> dug (open) well, shallow tube well, deep tube well, bore well, filter point (driven) well, radial collector well, infiltration gallery.</li>
+<li><b>Tube well parts:</b> housing pipe, blind pipe, <b>strainer (screen)</b> opposite the water layers, gravel pack, bail plug. Strainer types: slotted pipe, wire-wound, brass strainer, cavity type (no strainer in a strong rock).</li>
+<li><b>Drilling methods:</b> <b>percussion (cable tool)</b> for hard rock and boulders; <b>direct rotary</b> with drilling mud for soft layers; <b>reverse rotary</b> for large holes in sand; <b>jetting</b> and <b>hand boring</b> for shallow wells; <b>down-the-hole hammer</b> for hard rock.</li>
+<li><b>Well development</b> (surging, backwashing, pumping with air) clears fine material around the screen to raise the yield.</li>
+<li><b>Groundwater recharge:</b> percolation tanks, recharge pits, check dams, injection wells. <b>Groundwater estimation</b> uses water table fluctuation × specific yield × area.</li>
+</ul>
+
+<div class="ex"><h3>Worked numerical examples in the style of the Graduate Aptitude Test in Engineering: groundwater and wells</h3><p class="q">Example 1. Unconfined aquifer: permeability 15 m/day. Water depth is 15 m at 0.2 m from the well and 20 m at 100 m. Find the discharge.</p><p class="s">Q = π × K × (h₂² − h₁²) ÷ ln(r₂ ÷ r₁) = π × 15 × (400 − 225) ÷ ln(500) = 8247 ÷ 6.215 = 1327 m³/day.</p><p class="q">Example 2. A well gives 30 L/s with a drawdown of 6 m. Find the specific capacity.</p><p class="s">30 ÷ 6 = 5 L/s per metre of drawdown.</p><p class="q">Example 3. Aquifer permeability is 25 m/day and thickness 20 m. Find transmissivity. The water table rises 1.5 m over 100 ha with specific yield 0.12. Find the recharge volume.</p><p class="s">T = 25 × 20 = 500 m²/day. Volume = 1.5 × 0.12 × 1,000,000 m² = 180,000 m³.</p><p class="q">Example 4. A tube well pumps 40 L/s against a total head of 35 m with overall efficiency 55 percent. Find the input power.</p><p class="s">Power = ρ g Q H ÷ η = 9.81 × 0.04 × 35 ÷ 0.55 = 13.73 ÷ 0.55 = 25.0 kW.</p></div>
+
+<h2 id="survey">6. Surveying</h2>
+<div class="what"><b>What it does:</b> measures land lengths, angles and heights to draw maps and mark out fields, channels and structures.</div>
+<table><tr><th>Method</th><th>What it measures</th><th>Remember</th></tr>
+<tr><td>Chain survey</td><td>Lengths only</td><td>Metric chains are 20 m or 30 m long; Gunter's chain is 66 feet (100 links). Used for small, open, flat land. A <b>well-conditioned triangle</b> has no angle below 30 degrees. Offsets are measured at right angles from the chain line.</td></tr>
+<tr><td>Compass survey</td><td>Bearings</td><td>Whole circle bearing 0 to 360 degrees; quadrantal bearing 0 to 90 with direction letters. <b>Local attraction</b> is found by comparing forward and back bearings (they differ by exactly 180 degrees when there is none).</td></tr>
+<tr><td>Plane table survey</td><td>Map drawn in the field</td><td>Methods: radiation, intersection, traversing, resection. Resection problems: two-point and three-point (Bessel's method, Lehmann's rules).</td></tr>
+<tr><td>Levelling</td><td>Heights</td><td>Uses a level and staff. Backsight (reading on a known point), foresight (reading on a new point), intermediate sight.</td></tr>
+<tr><td>Theodolite</td><td>Horizontal and vertical angles</td><td>Temporary adjustments: centring, levelling, focusing. Measure with face left and face right to cancel errors. A transit theodolite can swing its telescope fully over.</td></tr>
+<tr><td>Tacheometry</td><td>Distance and height by angle and stadia</td><td>Horizontal distance = multiplying constant × staff intercept + additive constant (usually 100 and 0).</td></tr></table>
+
+<h3>Levelling facts</h3>
+<ul>
+<li><b>Height of instrument method:</b> instrument height = benchmark level + backsight; level of a new point = instrument height − foresight. <b>Rise and fall method:</b> compare successive readings. Both give the same answers. Arithmetic check: sum of backsights − sum of foresights = last level − first level.</li>
+<li><b>Curvature and refraction correction</b> = 0.0673 × distance² (distance in km, result in metres). The earth's curvature raises readings, refraction lowers them by one seventh of the curvature effect.</li>
+<li><b>Reciprocal levelling</b> removes errors of curvature, refraction and instrument collimation when the two points cannot be levelled from the middle.</li>
+<li>Contours: lines joining points of equal height. Close contours mean steep slope; far apart mean gentle; they never cross, except at an overhanging cliff or cave. Contour interval is constant on a map.</li>
+</ul>
+
+<h3>Theodolite traverse</h3>
+<ul>
+<li>Interior angles of a closed traverse sum to (2 × number of sides − 4) × 90 degrees.</li>
+<li><b>Bowditch's rule</b> distributes the closing error in proportion to the length of each side. <b>Transit rule</b> distributes in proportion to latitude and departure.</li>
+</ul>
+<h3>Areas</h3>
+<ul>
+<li>Trapezoidal rule for offsets; <b>Simpson's rule</b> needs an odd number of ordinates (even number of strips) and is more exact for curves. Area from coordinates uses the cross-multiplication (shoelace) method. Volume of earthwork: prismoidal formula, average end area.</li>
+<li>Modern tools: total station, global positioning system, and remote sensing and geographic information systems for maps and watershed work.</li>
+</ul>
+
+<div class="ex"><h3>Worked numerical examples in the style of the Graduate Aptitude Test in Engineering: surveying</h3><p class="q">Example 1. Levelling readings: backsight 2.105 on a benchmark of 250.000 m, foresight 1.350 (change point), backsight 1.865, foresight 2.410. Find the levels and check them.</p><p class="s">Instrument height 1 = 252.105; level of point 1 = 250.755. Instrument height 2 = 250.755 + 1.865 = 252.620; level of point 2 = 250.210. Check: sum of backsights − sum of foresights = 3.970 − 3.760 = 0.210 = 250.210 − 250.000.</p><p class="q">Example 2. Find the combined curvature and refraction correction for a sight of 800 m.</p><p class="s">C = 0.0673 × (0.8)² = 0.0431 m, about 43 mm.</p><p class="q">Example 3. A closed traverse of total length 800 m has a closing error of 0.30 m in latitude and 0.40 m in departure. Find the relative accuracy.</p><p class="s">Linear error = √(0.30² + 0.40²) = 0.50 m. Relative accuracy = 0.50 ÷ 800 = 1 in 1600.</p><p class="q">Example 4. Offsets at 10 m spacing are 3.0, 4.2, 5.0, 4.6 and 3.8 m. Find the area by Simpson's rule and the trapezoidal rule.</p><p class="s">Simpson: (10 ÷ 3) × [3.0 + 3.8 + 4 × (4.2 + 4.6) + 2 × 5.0] = 3.333 × 52 = 173.3 m². Trapezoidal: 10 × [(3.0 + 3.8) ÷ 2 + 4.2 + 5.0 + 4.6] = 172 m².</p><p class="q">Example 5. In tacheometry the staff intercept is 1.50 m on a horizontal sight, with multiplying constant 100 and additive constant 0. Find the distance.</p><p class="s">D = 100 × 1.50 + 0 = 150 m.</p><p class="q">Example 6. A 100 m length measured along a 5 degree slope. Find the horizontal distance.</p><p class="s">100 × cos 5° = 99.62 m.</p></div>
+
+<h2 id="struct">7. Forces, beams and trusses</h2>
+<div class="what"><b>What it does:</b> tells whether farm structures such as beams, frames and columns are strong enough, and how much they bend.</div>
+<ul>
+<li><b>Stress</b> = force ÷ area. <b>Strain</b> = change in length ÷ original length. <b>Hooke's law:</b> stress = Young's modulus × strain (within the elastic limit). <b>Poisson's ratio</b> = lateral strain ÷ longitudinal strain (about 0.3 for steel).</li>
+<li>Relations between moduli: Young's modulus = 2 × shear modulus × (1 + Poisson's ratio) = 3 × bulk modulus × (1 − 2 × Poisson's ratio).</li>
+<li>Thermal stress in a fixed bar = Young's modulus × expansion coefficient × temperature rise.</li>
+<li><b>Factor of safety</b> = failure stress ÷ working stress.</li>
+</ul>
+<h3>Beams</h3>
+<div class="fig"><svg viewBox="0 0 560 270" width="560" role="img" aria-label="Simply supported beam with uniform load, shear force and bending moment diagrams">
+<rect x="0" y="0" width="560" height="270" fill="#fff"/>
+<line x1="80" y1="45" x2="480" y2="45" stroke="#333" stroke-width="5"/>
+<g stroke="#c62828"><line x1="100" y1="15" x2="100" y2="40"/><line x1="160" y1="15" x2="160" y2="40"/><line x1="220" y1="15" x2="220" y2="40"/><line x1="280" y1="15" x2="280" y2="40"/><line x1="340" y1="15" x2="340" y2="40"/><line x1="400" y1="15" x2="400" y2="40"/><line x1="460" y1="15" x2="460" y2="40"/></g>
+<text x="500" y="25" font-size="12" fill="#c62828">load w per metre</text>
+<polygon points="80,50 70,70 90,70" fill="#555"/><polygon points="480,50 470,70 490,70" fill="#555"/><circle cx="480" cy="74" r="4" fill="#555"/>
+<text x="20" y="100" font-size="12">Shear force</text>
+<line x1="80" y1="130" x2="480" y2="130" stroke="#999"/><polyline points="80,130 80,100 480,160 480,130" fill="#bbdefb" stroke="#1565c0" stroke-width="2"/>
+<text x="90" y="95" font-size="12">+wL/2</text><text x="420" y="178" font-size="12">−wL/2</text><text x="250" y="124" font-size="11">zero at the middle</text>
+<text x="20" y="200" font-size="12">Bending moment</text>
+<line x1="80" y1="215" x2="480" y2="215" stroke="#999"/><path d="M80 215 Q280 295 480 215" fill="#c8e6c9" stroke="#2e7d32" stroke-width="2"/>
+<text x="235" y="268" font-size="12">maximum = wL²/8 at the middle</text>
+</svg><p>Figure 5. Simply supported beam with load spread evenly: shear force and bending moment.</p></div>
+<ul>
+<li><b>Supports:</b> simply supported (one pin, one roller), cantilever (fixed at one end), fixed, continuous, overhanging.</li>
+<li><b>Maximum bending moment:</b> simply supported with point load W at the centre = W × L ÷ 4; with load w per metre spread evenly = w × L² ÷ 8; cantilever with end load = W × L; cantilever with spread load = w × L² ÷ 2.</li>
+<li><b>Rules:</b> shear force changes suddenly at a point load; bending moment is greatest where shear force crosses zero; the slope of the bending moment diagram equals the shear force. <b>Point of contraflexure</b> is where bending moment changes sign.</li>
+<li><b>Bending equation:</b> moment ÷ second moment of area = stress ÷ distance from the neutral axis = Young's modulus ÷ radius of curvature.</li>
+<li><b>Second moment of area:</b> rectangle = width × depth³ ÷ 12; circle = π × diameter⁴ ÷ 64. Section modulus = second moment ÷ distance to the farthest fibre. A deeper section is far stronger in bending (cube of depth).</li>
+<li><b>Deflection:</b> cantilever end load = W × L³ ÷ (3 × E × I); simply supported central load = W × L³ ÷ (48 × E × I); simply supported spread load = 5 × w × L⁴ ÷ (384 × E × I).</li>
+<li><b>Torsion:</b> torque ÷ polar moment = shear stress ÷ radius = shear modulus × twist angle ÷ length.</li>
+</ul>
+<h3>Trusses and columns</h3>
+<ul>
+<li>A <b>truss</b> is a frame of straight members joined at pins that carry only pull or push. A <b>perfect truss</b> has members = 2 × joints − 3. Fewer is deficient, more is redundant.</li>
+<li>Solve by the <b>method of joints</b> (balance forces at each pin) or <b>method of sections</b> (cut the truss and balance one side). Tension members pull away from the joint, compression members push on it.</li>
+<li><b>Euler's buckling load</b> for a long column = π² × E × I ÷ (effective length)². Effective length: both ends hinged = L; both fixed = L ÷ 2; one fixed and one free = 2 × L; one fixed and one hinged = 0.707 × L.</li>
+<li><b>Slenderness ratio</b> = effective length ÷ radius of gyration; Euler works only for long columns.</li>
+<li>Centre of area: triangle at one third of the height from the base; semicircle at 4r ÷ (3π) from the diameter.</li>
+</ul>
+<div class="seen"><b>Practice link:</b> in the Graduate Aptitude Test in Engineering, bending moment at midspan, column buckling load, and Mohr's circle ideas are common. Learn the three beam formulas and the effective length list.</div>
+
+<div class="ex"><h3>Worked numerical examples in the style of the Graduate Aptitude Test in Engineering: forces, beams, trusses and columns</h3><p class="q">Example 1. A steel rod 20 mm in diameter and 2 m long carries 50 kN. E = 200 GPa. Find stress, strain and elongation.</p><p class="s">Area = 314.2 mm². Stress = 50,000 ÷ 314.2 = 159.2 MPa. Strain = 159.2 ÷ 200,000 = 7.96 × 10⁻⁴. Elongation = 7.96 × 10⁻⁴ × 2000 = 1.59 mm.</p><p class="q">Example 2. A cantilever 2 m long carries 5 kN at the free end. E = 200 GPa and second moment of area 8 × 10⁻⁶ m⁴. Find the tip deflection.</p><p class="s">δ = W × L³ ÷ (3 × E × I) = 5000 × 8 ÷ (3 × 200 × 10⁹ × 8 × 10⁻⁶) = 40,000 ÷ 4.8 × 10⁶ = 8.33 mm.</p><p class="q">Example 3. A simply supported beam of 4 m span carries 20 kN at the centre. The section is 100 mm wide and 200 mm deep. Find the maximum bending stress.</p><p class="s">M = W × L ÷ 4 = 20 kN·m. Section modulus = 100 × 200² ÷ 6 = 666,667 mm³. Stress = 20 × 10⁶ ÷ 666,667 = 30 MPa.</p><p class="q">Example 4. Two members at 45 degrees to the horizontal meet at the apex of a truss carrying 10 kN downward. Find the force in each member.</p><p class="s">Vertical balance: 2 × F × sin 45° = 10, so F = 10 ÷ 1.414 = 7.07 kN in each, compression.</p><p class="q">Example 5. A steel column with both ends fixed is 4 m long. E = 200 GPa and I = 5 × 10⁻⁶ m⁴. Find the Euler buckling load.</p><p class="s">Effective length = 4 ÷ 2 = 2 m. P = π² × E × I ÷ Le² = 9.87 × 200 × 10⁹ × 5 × 10⁻⁶ ÷ 4 = 2.47 × 10⁶ N = 2467 kN.</p><p class="q">Example 6. A solid shaft of 50 mm diameter carries 10 kW at 300 turns per minute. Find the torque and the shear stress.</p><p class="s">ω = 2π × 300 ÷ 60 = 31.4 rad/s. Torque = 10,000 ÷ 31.4 = 318 N·m. Shear stress = 16 × T ÷ (π × d³) = 16 × 318 ÷ (π × 1.25 × 10⁻⁴) = 13.0 MPa.</p></div>
+
+<h2 id="hydro">8. Hydrology, runoff and watershed work</h2>
+<div class="what"><b>What it does:</b> measures and predicts rainfall and the water that runs off the land, so that tanks, bunds, drains and spillways are sized correctly.</div>
+<h3>Rainfall</h3>
+<ul>
+<li><b>Rain gauges:</b> non-recording (Symons' gauge) and recording (tipping bucket, weighing, float type). Install in the open at a distance of at least twice the height of nearby obstacles.</li>
+<li><b>Average rainfall over an area:</b> arithmetic mean (flat, uniform), <b>Thiessen polygon</b> (weights by the area nearer each gauge), <b>isohyetal method</b> (most accurate, uses lines of equal rain).</li>
+<li><b>Missing data:</b> normal ratio method. <b>Double mass curve:</b> checks whether a gauge record is consistent (a change in slope shows a problem).</li>
+<li><b>Return period</b> = 1 ÷ probability of the event in any year. A 25-year storm has a 4 percent chance each year.</li>
+<li>Intensity-duration-frequency curves give design rain intensity for a chosen duration and return period.</li>
+</ul>
+<h3>Losses</h3>
+<ul>
+<li><b>Evaporation</b> is measured with a Class A pan or a sunken pan; <b>infiltration</b> with rings. <b>Interception</b> is rain caught on leaves and never reaching the soil.</li>
+<li><b>Phi-index:</b> the constant rate of loss that gives the right total effective rain. <b>W-index</b> is similar but corrects for initial loss.</li>
+</ul>
+<h3>Runoff estimation</h3>
+<ul>
+<li><b>Rational method</b> (small catchments): peak discharge in cubic metres per second = runoff coefficient × rain intensity (millimetres per hour) × area (hectares) ÷ 360. Use the rain whose duration equals the <b>time of concentration</b>, the time for water from the farthest point to reach the outlet.</li>
+<li><b>Time of concentration</b> (Kirpich): 0.0195 × length^0.77 × slope^(−0.385), with length in metres and the answer in minutes.</li>
+<li><b>Soil Conservation Service curve number method:</b> storage S = 25400 ÷ curve number − 254 (millimetres). Initial loss = 0.2 × S. Runoff = (rain − 0.2 × S)² ÷ (rain + 0.8 × S), valid only when rain is above 0.2 × S. A higher curve number means more runoff (paved surfaces are about 98; dense grass has a much lower number than bare soil).</li>
+<li>Antecedent moisture condition: dry (one), average (two), wet (three). Hydrologic soil groups A to D go from sand (low runoff) to clay (high runoff).</li>
+</ul>
+<h3>Hydrograph</h3>
+<div class="fig"><svg viewBox="0 0 560 240" width="560" role="img" aria-label="Flood hydrograph">
+<rect x="0" y="0" width="560" height="240" fill="#fff"/>
+<line x1="50" y1="200" x2="530" y2="200" stroke="#333"/><line x1="50" y1="20" x2="50" y2="200" stroke="#333"/>
+<text x="260" y="225" font-size="12">Time</text><text x="4" y="110" font-size="12" transform="rotate(-90 14 110)">Discharge</text>
+<path d="M50 185 L130 182 Q180 60 230 40 Q300 90 380 150 Q440 175 530 180" fill="none" stroke="#1565c0" stroke-width="3"/>
+<line x1="50" y1="182" x2="530" y2="182" stroke="#8d6e63" stroke-dasharray="5 4"/><text x="330" y="196" font-size="11" fill="#8d6e63">base flow</text>
+<line x1="230" y1="40" x2="230" y2="200" stroke="#c62828" stroke-dasharray="4 3"/><text x="236" y="38" font-size="12" fill="#c62828">peak</text>
+<text x="80" y="165" font-size="11">rising limb</text><text x="300" y="115" font-size="11">recession (falling) limb</text>
+</svg><p>Figure 6. Flood hydrograph and its parts.</p></div>
+<ul>
+<li><b>Unit hydrograph:</b> the direct runoff hydrograph from 1 centimetre of effective rain, spread evenly over the catchment, in a fixed time (the unit duration). It rests on two ideas: discharges scale with rain depth, and runoffs from separate rains add (<b>linearity and superposition</b>).</li>
+<li><b>S-curve</b> converts a unit hydrograph to a different duration. <b>Synthetic unit hydrographs</b> (Snyder) are used when no gauge data exist.</li>
+<li><b>Base flow separation:</b> subtract groundwater flow from the flood hydrograph to get direct runoff.</li>
+<li><b>Flood frequency:</b> Gumbel (extreme value) and log-Pearson type three methods.</li>
+<li><b>Flood routing:</b> storage change = inflow − outflow. The <b>Muskingum method</b> says storage = K × (x × inflow + (1 − x) × outflow). Reservoir routing uses level-pool methods. Peak outflow of a reservoir occurs when it meets the inflow hydrograph on its falling limb.</li>
+</ul>
+<h3>Watershed management</h3>
+<ul>
+<li><b>Watershed:</b> the land area that drains to one point. Prime planning unit in India: micro-watersheds of 500 to 1000 hectares. Management combines soil conservation, water harvesting and better crops.</li>
+<li><b>Farm ponds</b> store runoff for protective irrigation. <b>Check dams</b> and <b>percolation tanks</b> recharge groundwater. <b>Gully plugs</b>, <b>contour bunds</b> and <b>vegetative barriers</b> hold soil.</li>
+<li>Shape matters: a long thin watershed gives a flatter, later peak; a round one gives a sharp, early peak. <b>Drainage density</b> = total stream length ÷ area.</li>
+</ul>
+
+<div class="ex"><h3>Worked numerical examples in the style of the Graduate Aptitude Test in Engineering: hydrology</h3><p class="q">Example 1. Three rain gauges read 80, 100 and 120 mm. Their Thiessen polygon areas are 20, 50 and 30 km². Find the average rainfall.</p><p class="s">(80 × 20 + 100 × 50 + 120 × 30) ÷ 100 = (1600 + 5000 + 3600) ÷ 100 = 102 mm.</p><p class="q">Example 2. A catchment has flow length 2000 m and slope 0.02. Find the time of concentration by Kirpich's formula. For rain intensity 70 mm/h, runoff coefficient 0.35 and area 80 ha, find the peak flow.</p><p class="s">Tc = 0.0195 × 2000^0.77 × 0.02^−0.385 = 0.0195 × 348 × 4.51 = 30.6 minutes. Peak = C × i × A ÷ 360 = 0.35 × 70 × 80 ÷ 360 = 5.44 m³/s.</p><p class="q">Example 3. Curve number 75 and rain 80 mm over 100 ha. Find runoff depth and volume.</p><p class="s">S = 25400 ÷ 75 − 254 = 84.7 mm. Initial loss = 16.9 mm. Runoff = (80 − 16.9)² ÷ (80 + 0.8 × 84.7) = 3978 ÷ 147.7 = 26.9 mm. Volume = 0.0269 × 1,000,000 = 26,900 m³.</p><p class="q">Example 4. A 2-hour unit hydrograph has ordinates 0, 10, 30, 20, 10, 0 m³/s at 2-hour steps. Find the catchment area.</p><p class="s">Volume = (10 + 30 + 20 + 10) × 7200 s = 504,000 m³. This is 1 cm over the catchment, so area = 504,000 ÷ 0.01 = 50.4 × 10⁶ m² = 50.4 km².</p><p class="q">Example 5. Find the chance of at least one 50-year flood in 10 years.</p><p class="s">1 − (1 − 1 ÷ 50)¹⁰ = 1 − 0.98¹⁰ = 1 − 0.817 = 0.183, or 18.3 percent.</p><p class="q">Example 6. In a reservoir, inflow is 120 m³/s and outflow 80 m³/s for one hour. Find the change in storage.</p><p class="s">(120 − 80) × 3600 = 144,000 m³.</p><p class="q">Example 7. Muskingum: K = 12 h and x = 0.2. Find storage when inflow is 200 and outflow is 150 m³/s.</p><p class="s">S = K × [x × I + (1 − x) × O] = 12 × (0.2 × 200 + 0.8 × 150) = 12 × 160 = 1920 (m³/s)·h.</p></div>
+
+<h2 id="erosion">9. Erosion control structures</h2>
+<div class="what"><b>What it does:</b> keeps soil on the land and carries extra water safely down the slope.</div>
+<ul>
+<li><b>Stages of water erosion:</b> raindrop splash → sheet → rill → gully → stream bank. Splash begins the process.</li>
+<li><b>Universal Soil Loss Equation:</b> yearly soil loss = rainfall erosivity × soil erodibility × slope length factor × slope steepness factor × crop cover factor × support practice factor. Units: tonnes per hectare per year. Remove any one factor to see the effect: bare soil has the cover factor near 1; good vegetation brings it down; contouring and terracing reduce the support practice factor.</li>
+<li><b>Wind erosion:</b> soil moves by <b>saltation</b> (jumping, about 50 to 75 percent), <b>suspension</b> (fine dust) and <b>surface creep</b>. Control by shelterbelts, windbreaks, stubble mulch, strip cropping and keeping the soil moist and rough.</li>
+</ul>
+<table><tr><th>Structure</th><th>Use</th></tr>
+<tr><td>Contour bund</td><td>Low slopes up to about 6 percent in low-rain areas; holds the water in the field.</td></tr>
+<tr><td>Graded bund (channel terrace)</td><td>Higher rainfall; has a small slope along the bund, so extra water leaves safely through a grassed waterway.</td></tr>
+<tr><td>Bench terrace</td><td>Steep land of 15 to 30 percent slope; turns the slope into level steps. Types: level, sloping inward, sloping outward (for low rain).</td></tr>
+<tr><td>Broad-base terrace</td><td>Gentle slopes up to about 8 percent; can be cropped across.</td></tr>
+<tr><td>Contour trenches, staggered trenches</td><td>Forestry and non-arable steep land.</td></tr>
+<tr><td>Grassed waterway</td><td>Carries runoff down the slope; width and depth fixed from design discharge and a safe velocity.</td></tr>
+<tr><td>Check dam, drop spillway</td><td>Control gully heads. <b>Drop spillway</b> has a vertical fall and stilling basin; <b>chute spillway</b> carries water down a steep sloping channel; <b>drop inlet</b> (also called box inlet) and <b>hood inlet</b> are pipe spillways for ponds and dams.</td></tr>
+<tr><td>Vegetative barriers</td><td>Vetiver or grass strips on contour; cheap and long-lasting.</td></tr></table>
+<ul>
+<li><b>Vertical interval</b> between terraces rises with slope and with rain erosiveness. Closer spacing is used on steep land or erodible soil.</li>
+<li><b>Contour farming, strip cropping, mulching, cover crops and conservation tillage</b> are agronomic measures that reduce the cover factor.</li>
+</ul>
+
+<div class="ex"><h3>Worked numerical examples in the style of the Graduate Aptitude Test in Engineering: erosion control</h3><p class="q">Example 1. R = 400, K = 0.30, LS = 1.5, C = 0.2, P = 0.5. Find yearly soil loss. What is it if no support practice is used?</p><p class="s">A = 400 × 0.30 × 1.5 × 0.2 × 0.5 = 18 t/ha/year. With P = 1, A = 36 t/ha/year, so the practice halves the loss.</p><p class="q">Example 2. A bund has top width 0.3 m, height 0.5 m and side slopes 1.5 to 1. Bunds are 20 m apart. Find earthwork per hectare.</p><p class="s">Base width = 0.3 + 2 × 1.5 × 0.5 = 1.8 m. Area = (0.3 + 1.8) ÷ 2 × 0.5 = 0.525 m². Bund length per hectare = 10,000 ÷ 20 = 500 m. Volume = 0.525 × 500 = 262 m³ per hectare.</p><p class="q">Example 3. The tolerable soil loss is 10 t/ha/year with R = 400, K = 0.30, LS = 1.5 and P = 0.5. What crop cover factor is needed?</p><p class="s">10 = 400 × 0.30 × 1.5 × C × 0.5 = 90 × C, so C = 0.111.</p></div>
+
+<h2 id="dry">10. Dry-land farming and soil moisture</h2>
+<div class="what"><b>What it does:</b> covers crop production where rainfall is low and uncertain, which is most of India's rainfed area.</div>
+<ul>
+<li><b>Dry farming</b> is crop growing in regions with annual rainfall below about 750 millimetres without irrigation. <b>Dry land farming</b> in rainfall of 500 to 750 mm uses moisture conservation; <b>dry farming proper</b> is below 500 mm; <b>rainfed farming</b> is above 750 mm.</li>
+<li><b>Moisture conservation:</b> contour tillage, mulching (straw, plastic, dust mulch), bunds, weed control, ridge and furrow, in-situ conservation, anti-transpirants, reflectants.</li>
+<li><b>Efficient crops and varieties:</b> short-duration, drought-tolerant; sowing with the first effective rain; thinning plants; <b>mid-season correction</b> when drought hits (thin the crop, mulch, and use the foliar spray advised by the local agriculture university).</li>
+<li><b>Contingency crop planning:</b> change crop or variety when the monsoon is late.</li>
+<li><b>Rainwater harvesting</b> in farm ponds with a lining, and supplemental (life-saving) irrigation at the critical stage.</li>
+<li><b>Soil moisture content measures:</b> see section 3. Soil water potential: tensiometer for wet soil, pressure plate for higher suctions, psychrometer for wilting range.</li>
+<li><b>Evaporation from soil</b> occurs in stages: first at a high steady rate while the surface is wet, then falling as the surface dries.</li>
+</ul>
+
+<div class="ex"><h3>Worked numerical examples in the style of the Graduate Aptitude Test in Engineering: dry-land farming</h3><p class="q">Example 1. Wet soil 150 g dries to 125 g. Bulk density is 1.4 g/cm³ and the root zone is 60 cm. Find the water depth.</p><p class="s">Water content (dry basis) = 25 ÷ 125 = 20 percent. Volumetric = 0.20 × 1.4 = 28 percent. Depth = 0.28 × 600 = 168 mm.</p><p class="q">Example 2. A farm pond has a 10 ha catchment, 600 mm rain and runoff coefficient 0.25. Losses are 30 percent. How many 50 mm irrigations can it give on 5 ha?</p><p class="s">Inflow = 10 × 10,000 × 0.6 × 0.25 = 15,000 m³. Usable = 15,000 × 0.7 = 10,500 m³. One irrigation = 0.05 × 50,000 m² = 2500 m³. Number = 10,500 ÷ 2500 = 4.2, so about 4 irrigations.</p></div>
+
+<h2 id="prac">Practice questions (my own)</h2>
+<p class="note">Try each first, then read the answer. Use 9.81 for gravity.</p>
+<ol>
+<li>Water flows at 0.01 cubic metres per second in a 100 mm diameter pipe. Find the velocity, and say whether the flow is laminar or turbulent if viscosity ÷ density = 10⁻⁶ square metres per second.<br><i>Answer: area = 0.007854 m²; velocity = 1.27 m/s. Reynolds number = 1.27 × 0.1 ÷ 10⁻⁶ ≈ 127,000, so turbulent.</i></li>
+<li>Manning's equation: rectangular channel 2 m wide, 1 m deep, roughness 0.015, slope 0.0004. Find the discharge.<br><i>Answer: area 2, wetted perimeter 4, hydraulic radius 0.5. Velocity = (1/0.015) × 0.5^(2/3) × 0.02 = 0.84 m/s. Discharge = 1.68 m³/s.</i></li>
+<li>A soil has void ratio 0.6 and specific gravity of solids 2.7. Find porosity and dry unit weight.<br><i>Answer: porosity = 0.6 ÷ 1.6 = 0.375. Dry unit weight = 2.7 × 9.81 ÷ 1.6 = 16.55 kN/m³.</i></li>
+<li>Field capacity 28 percent and wilting point 14 percent by weight, bulk density 1.4 g/cm³, root depth 0.6 m, readily available fraction 50 percent. Find the depth of readily available water.<br><i>Answer: available water depth = 0.14 × 1.4 × 600 = 117.6 mm; half of this = 58.8 mm.</i></li>
+<li>Net irrigation depth is 50 mm and application efficiency is 75 percent. What gross depth should be applied?<br><i>Answer: 50 ÷ 0.75 = 66.7 mm.</i></li>
+<li>Base period is 120 days and duty is 1500 hectares per cubic metre per second. Find the delta.<br><i>Answer: 8.64 × 120 ÷ 1500 = 0.69 m.</i></li>
+<li>Confined aquifer: permeability 20 m/day, thickness 10 m, drawdown difference between two wells 3 m, radii 0.1 m and 100 m. Find the discharge.<br><i>Answer: 2π × 20 × 10 × 3 ÷ ln(1000) = 3770 ÷ 6.908 ≈ 546 m³/day.</i></li>
+<li>Irrigation water has conductivity 1.5 dS/m and the crop tolerates 4 dS/m in the soil extract. Find the leaching requirement.<br><i>Answer: 1.5 ÷ (5 × 4 − 1.5) = 0.081, so about 8 percent.</i></li>
+<li>A level reading of 1.525 m is taken on a benchmark of level 100.000 m. A foresight of 2.340 m is taken on the next point. Find its level.<br><i>Answer: instrument height = 101.525; level = 101.525 − 2.340 = 99.185 m.</i></li>
+<li>Catchment of 50 hectares, runoff coefficient 0.4, rain intensity 60 mm/h. Find the peak runoff by the rational method.<br><i>Answer: 0.4 × 60 × 50 ÷ 360 = 3.33 m³/s.</i></li>
+<li>Curve number 80, rainfall 100 mm. Find runoff.<br><i>Answer: S = 25400 ÷ 80 − 254 = 63.5 mm; initial loss = 12.7 mm; runoff = (100 − 12.7)² ÷ (100 + 0.8 × 63.5) = 7621 ÷ 150.8 ≈ 50.5 mm.</i></li>
+<li>A simply supported beam of 6 m span carries a spread load of 10 kN/m. Find the reactions and the maximum bending moment.<br><i>Answer: each reaction = 30 kN; maximum moment = 10 × 36 ÷ 8 = 45 kN·m.</i></li>
+<li>A steel column, both ends hinged, is 3 m long with E = 200 GPa and second moment of area 2 × 10⁻⁶ m⁴. Find the Euler load.<br><i>Answer: π² × 200×10⁹ × 2×10⁻⁶ ÷ 9 ≈ 439 kN.</i></li>
+<li>True or false: for a sprinkler system, the application rate should be more than the infiltration rate.<br><i>Answer: False. It must be less, to avoid runoff.</i></li>
+<li>Name the three soil consistency limits in order of increasing water content.<br><i>Answer: shrinkage limit, plastic limit, liquid limit.</i></li>
+<li>Which gypsum or leaching suits a sodic soil, and which a saline soil?<br><i>Answer: sodic needs gypsum then leaching; saline needs leaching with good drainage.</i></li>
+</ol>
+
+<h2>Numbers to remember</h2>
+<table><tr><th>Item</th><th>Value</th></tr>
+<tr><td>Reynolds number limits in pipes</td><td>below 2000 laminar; above 4000 turbulent</td></tr>
+<tr><td>Field capacity / wilting point suction</td><td>about 1/3 bar and 15 bar</td></tr>
+<tr><td>Delta formula</td><td>8.64 × base period ÷ duty</td></tr>
+<tr><td>Clay / silt / sand sizes</td><td>below 0.002 / 0.002 to 0.05 / 0.05 to 2 mm</td></tr>
+<tr><td>Salty soil limits</td><td>conductivity 4 dS/m; pH 8.5; sodium 15 percent</td></tr>
+<tr><td>Curve number storage</td><td>25400 ÷ curve number − 254</td></tr>
+<tr><td>Rational method</td><td>coefficient × intensity × area ÷ 360</td></tr>
+<tr><td>Beam moment</td><td>spread load wL²/8; point load WL/4; cantilever end load WL</td></tr>
+<tr><td>Curvature and refraction</td><td>0.0673 × distance² (kilometres, giving metres)</td></tr>
+<tr><td>Perfect truss</td><td>members = 2 × joints − 3</td></tr></table>
+
+<p class="note">Based on the official syllabus, a sample of the 2024 Paper 2 questions plus the 2024 Paper 1 pages I saw, and public Graduate Aptitude Test in Engineering topic guides. Check numbers against a standard textbook before the exam. These notes are an unofficial study aid.</p>
+</main></body></html>
