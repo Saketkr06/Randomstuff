@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agricultural Engineering study plan</title>
+<meta name="claude:search" content="A 17 week study planner for the Bihar Public Service Commission Agricultural Engineering exam. Each week lists a topic, what to read, and three tick boxes plus a test score box. It shows days left, overall progress, the daily routine, a tick list of the official syllabus lines and a mistake list. Also called a study tracker or exam timetable.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+/* layout idea: one narrow column, summary on top, week cards grouped under four phases */
+:root{
+  --paper:#f3f6f2; --card:#ffffff; --ink:#18271f; --muted:#56675d; --line:#d5ded7;
+  --accent:#1f6b45; --accent-soft:#dcebe1; --warn:#9a5b00; --warn-soft:#f8ebd2;
+  --font-body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --font-num:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --paper:#111915; --card:#1a251f; --ink:#e5eee8; --muted:#9db0a4; --line:#2d3c33;
+    --accent:#5fbf8a; --accent-soft:#1f3a2c; --warn:#e9b25a; --warn-soft:#3a2d12; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#111915; --card:#1a251f; --ink:#e5eee8; --muted:#9db0a4; --line:#2d3c33;
+  --accent:#5fbf8a; --accent-soft:#1f3a2c; --warn:#e9b25a; --warn-soft:#3a2d12; color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 var(--font-body);padding:20px 16px 56px}
+main{max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:22px}
+h1,h2,h3{text-wrap:balance;margin:0;line-height:1.25}
+h1{font-size:1.6rem;font-weight:600}
+h2{font-size:1.15rem;font-weight:600}
+p{margin:0}
+.num{font-family:var(--font-num);font-variant-numeric:tabular-nums}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+</style>
+
+</head>
+<body>
+<main>
+<a href="index.html" style="color:var(--accent);font-size:.9rem">&larr; Back to the main page</a>
+<section id="top">
+<style>
+#top{display:flex;flex-direction:column;gap:14px}
+#top .goal{color:var(--muted);max-width:65ch}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px}
+.tile b{display:block;font-family:var(--font-num);font-size:1.45rem;font-weight:500;color:var(--accent)}
+.tile span{font-size:.82rem;color:var(--muted)}
+.bar{height:10px;border-radius:6px;background:var(--accent-soft);overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--accent);transition:width .3s}
+@media (max-width:420px){.tiles{grid-template-columns:1fr 1fr 1fr;gap:8px}.tile{padding:10px}.tile b{font-size:1.15rem}}
+</style>
+<h1>Agricultural Engineering study plan</h1>
+<p class="goal">Goal: 400 out of 400 in the two technical papers, and at least 65 out of 100 in General Knowledge. Monday 21 December 2026 to Sunday 18 April 2027, 17 weeks.</p>
+<div class="tiles">
+  <div class="tile"><b id="t-days">--</b><span>days left</span></div>
+  <div class="tile"><b id="t-week">--</b><span>current week</span></div>
+  <div class="tile"><b id="t-done">0%</b><span>boxes ticked</span></div>
+</div>
+<div class="bar" role="progressbar" aria-label="Overall progress" aria-valuemin="0" aria-valuemax="100" id="bar"><i id="barfill"></i></div>
+</section>
+
+<section id="rhythm">
+<style>
+#rhythm{display:flex;flex-direction:column;gap:10px}
+.rtable{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow-x:auto}
+.rtable table{border-collapse:collapse;width:100%;min-width:480px;font-size:.92rem}
+.rtable th,.rtable td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+.rtable tr:last-child td{border-bottom:0}
+.rtable th{font-size:.78rem;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);font-weight:500}
+</style>
+<h2>Every week follows this routine</h2>
+<div class="rtable"><table>
+<tr><th>Day</th><th>Hours</th><th>What you do</th></tr>
+<tr><td>Monday to Friday</td><td class="num">2.5</td><td>1.5 hours reading the topic, 0.5 hour solving questions, 0.5 hour General Knowledge or Hindi</td></tr>
+<tr><td>Saturday</td><td class="num">6</td><td>3 hours finishing the topic and questions, 1.5 hours General Knowledge or Hindi, 1.5 hours revising last week</td></tr>
+<tr><td>Sunday</td><td class="num">5</td><td>1 hour test, 1 hour checking wrong answers, 1.5 hours revising two weeks back, 1.5 hours General Knowledge test</td></tr>
+</table></div>
+</section>
+
+<section id="weeks">
+<style>
+#weeks{display:flex;flex-direction:column;gap:26px}
+.phase{display:flex;flex-direction:column;gap:12px}
+.phead{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.phead small{color:var(--muted);font-size:.85rem}
+.wk{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;display:flex;flex-direction:column;gap:8px}
+.wk.now{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent-soft)}
+.wk.complete{opacity:.72}
+.wtop{display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap}
+.wtop .num{font-size:.85rem;color:var(--muted)}
+.pill{font-size:.72rem;font-weight:600;color:var(--accent);background:var(--accent-soft);border-radius:999px;padding:2px 8px;margin-left:8px}
+.wk h3{font-size:1rem}
+.wk .about{color:var(--muted);font-size:.92rem}
+.wk .from{font-size:.85rem;color:var(--muted)}
+.wk .from b{color:var(--ink);font-weight:500}
+.checks{display:flex;flex-direction:column;gap:2px;margin-top:4px}
+.checks label{display:flex;gap:10px;align-items:flex-start;padding:6px 0;cursor:pointer}
+.checks input{width:20px;height:20px;margin:1px 0 0;accent-color:var(--accent);flex:none}
+.score{display:flex;align-items:center;gap:8px;font-size:.9rem;color:var(--muted);margin-top:4px}
+.score input{width:84px;padding:6px 8px;border:1px solid var(--line);border-radius:6px;background:var(--paper);color:var(--ink);font:inherit;font-family:var(--font-num)}
+.score .flag{font-size:.82rem;padding:2px 8px;border-radius:6px}
+.flag.ok{background:var(--accent-soft);color:var(--accent)}
+.flag.low{background:var(--warn-soft);color:var(--warn)}
+</style>
+</section>
+
+<section id="syllabus">
+<style>
+#syllabus{display:flex;flex-direction:column;gap:10px}
+#syllabus>p{color:var(--muted);font-size:.92rem;max-width:65ch}
+.sg{background:var(--card);border:1px solid var(--line);border-radius:10px}
+.sg summary{cursor:pointer;padding:12px 14px;display:flex;justify-content:space-between;gap:10px;align-items:baseline;font-weight:600;list-style:none}
+.sg summary::-webkit-details-marker{display:none}
+.sg summary small{font-weight:400;color:var(--muted);font-family:var(--font-num);font-size:.8rem;white-space:nowrap}
+.sg .wkhint{font-weight:400;color:var(--muted);font-size:.82rem;display:block}
+.sg ul{list-style:none;margin:0;padding:0 14px 8px;display:flex;flex-direction:column}
+.sg li label{display:flex;gap:10px;align-items:flex-start;padding:7px 0;border-top:1px solid var(--line);cursor:pointer;font-size:.93rem}
+.sg li input{width:20px;height:20px;margin:1px 0 0;accent-color:var(--accent);flex:none}
+.sg .pending{padding:0 14px 14px;color:var(--warn);font-size:.9rem}
+</style>
+<h2>Syllabus, line by line</h2>
+<p>Wording follows the official syllabus, including its own spelling. Tick a line when you have read it and solved questions on it. Each line is one tick box. <span class="num" id="syl-total"></span></p>
+<div id="syl-list" style="display:flex;flex-direction:column;gap:10px"></div>
+</section>
+
+<section id="mistakes">
+<style>
+#mistakes{display:flex;flex-direction:column;gap:8px}
+#mistakes p{color:var(--muted);font-size:.92rem;max-width:65ch}
+#mistakes textarea{width:100%;min-height:150px;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:inherit;resize:vertical}
+</style>
+<h2>Mistake list</h2>
+<p>Write each wrong answer and the right idea in one line. In weeks 15 to 17 you revise from this list only.</p>
+<textarea id="mistake-box" placeholder="Week 1: canal falls are used to... (right idea: ...)"></textarea>
+</section>
+</main>
+
+<script>
+const START=Date.UTC(2026,11,21), END=Date.UTC(2027,3,18);
+const PHASES=[
+ {name:"Phase 1: big topics",dates:"21 Dec to 14 Feb",from:1,to:8},
+ {name:"Phase 2: rest of Paper II",dates:"15 Feb to 14 Mar",from:9,to:12},
+ {name:"Phase 3: fill the gaps",dates:"15 Mar to 28 Mar",from:13,to:14},
+ {name:"Phase 4: tests and revision",dates:"29 Mar to 18 Apr",from:15,to:17}
+];
+const W=[
+ ["21 to 27 Dec","Irrigation, part 1","How much water crops need and the ways to give it: surface, sprinkler and drip.","Irrigation and drainage notes, first half"],
+ ["28 Dec to 3 Jan","Irrigation, part 2","Canals and the structures that control flow: weirs, falls and gates.","Irrigation and drainage notes, second half"],
+ ["4 to 10 Jan","Drainage and salinity","Removing extra water and salts from the soil.","Irrigation and drainage notes, drainage chapters"],
+ ["11 to 17 Jan","Farm machinery, part 1","Machines that prepare soil and place seed: ploughs, harrows and seed drills.","Farm machinery notes, first half"],
+ ["18 to 24 Jan","Farm machinery, part 2","Machines that protect and harvest crops: sprayers, reapers, threshers and combines.","Farm machinery notes, second half"],
+ ["25 to 31 Jan","Hydrology","How rain turns into evaporation, infiltration and runoff.","Hydrology notes"],
+ ["1 to 7 Feb","Surveying and levelling","Measuring land positions, directions and heights.","Surveying and levelling notes"],
+ ["8 to 14 Feb","Soil and water conservation","Stopping soil loss by water and wind.","Soil and water conservation notes"],
+ ["15 to 21 Feb","Storage and handling","Keeping grain safe and moving it: bins, silos and conveyors.","Storage and handling notes"],
+ ["22 to 28 Feb","Engines, fuels and tractors","How engines make power and how tractors use it.","Farm power notes, engine and tractor chapters"],
+ ["1 to 7 Mar","Food and process engineering","Cleaning, drying, milling, parboiling and dairy.","Process and food engineering notes"],
+ ["8 to 14 Mar","Thermodynamics, solar, biogas and wind","The rules of heat and energy, and renewable power.","Thermodynamics notes and Farm power notes, energy chapters"],
+ ["15 to 21 Mar","Pumps, fluid mechanics, wells and groundwater","Moving water and finding it underground.","Your study book and the fluid mechanics reading pack"],
+ ["22 to 28 Mar","Strength of materials, soil mechanics, workshop, greenhouse","Strength of beams, soil behaviour, welding and shop tools, plant houses.","Your study book and the question bank"],
+ ["29 Mar to 4 Apr","Section tests","One test for each subject from the 2024 papers and the GATE question bank.","Question bank and 2024 papers"],
+ ["5 to 11 Apr","Two full practice papers","Both in exam time, then review every wrong answer.","2024 papers and mock papers"],
+ ["12 to 18 Apr","Revision of weak topics","Only what your mistake list shows, then one-line facts and formulas.","Your mistake list"]
+];
+const TASKS=n=>n<=14?["Read the topic (Monday to Friday)","Solve questions on it (Saturday)","Sunday test passed at 95% or more"]
+ :n===15?["Section tests for Paper I done","Section tests for Paper II done","Wrong answers added to the mistake list"]
+ :n===16?["Full paper 1: 180 or more right out of 200","Full paper 2: 195 or more right out of 200","Every wrong answer reviewed"]
+ :["Weak topics revised","Formula and one-line sheets read","Last General Knowledge test done"];
+const SCORE=n=>n<=15?{unit:"test %",pass:95}:n===16?{unit:"best of 200",pass:195}:null;
+
+let S={done:{},score:{},mistakes:"",syl:{}};
+const KEY="ae-plan-v1";
+try{const r=localStorage.getItem(KEY);if(r)S=Object.assign(S,JSON.parse(r))}catch(e){}
+const hot=window.claude&&window.claude.hot;
+const saved=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){};try{hot&&hot.snapshot&&hot.snapshot(()=>S)}catch(e){}};
+
+const weeks=document.getElementById("weeks");
+const now=Date.now(), curWeek=now<START?0:Math.min(17,Math.floor((now-START)/6048e5)+1);
+
+PHASES.forEach(p=>{
+  const ph=document.createElement("div");ph.className="phase";
+  ph.innerHTML=`<div class="phead"><h2>${p.name}</h2><small>${p.dates}</small></div>`;
+  for(let n=p.from;n<=p.to;n++){
+    const w=W[n-1],t=TASKS(n),sc=SCORE(n);
+    const d=document.createElement("div");d.className="wk"+(n===curWeek?" now":"");d.id="w"+n;
+    d.innerHTML=`<div class="wtop"><span class="num">Week ${n}</span><span class="num">${w[0]}${n===curWeek?'<span class="pill">This week</span>':''}</span></div>
+      <h3>${w[1]}</h3><p class="about">${w[2]}</p><p class="from"><b>Read from:</b> ${w[3]}</p>
+      <div class="checks">${t.map((x,i)=>`<label><input type="checkbox" id="c-${n}-${i}"><span>${x}</span></label>`).join("")}</div>
+      ${sc?`<div class="score"><label for="s-${n}">Score (${sc.unit})</label><input type="number" inputmode="numeric" min="0" max="${sc.pass>100?200:100}" id="s-${n}"><span class="flag" id="f-${n}"></span></div>`:""}`;
+    ph.appendChild(d);
+  }
+  weeks.appendChild(ph);
+});
+
+function paint(){
+  let tick=0,total=0;
+  for(let n=1;n<=17;n++){
+    let all=true;
+    for(let i=0;i<3;i++){const c=document.getElementById(`c-${n}-${i}`);c.checked=!!S.done[`${n}-${i}`];total++;if(c.checked)tick++;else all=false}
+    document.getElementById("w"+n).classList.toggle("complete",all);
+    const sc=SCORE(n);
+    if(sc){
+      const inp=document.getElementById("s-"+n),f=document.getElementById("f-"+n),v=S.score[n];
+      if(document.activeElement!==inp)inp.value=v===undefined?"":v;
+      if(v===undefined||v===""){f.textContent="";f.className="flag"}
+      else if(+v>=sc.pass){f.textContent="Passed";f.className="flag ok"}
+      else{f.textContent=n<=14?"Repeat this topic next Saturday":"Below target";f.className="flag low"}
+    }
+  }
+  const pct=Math.round(tick*100/total);
+  document.getElementById("t-done").textContent=pct+"%";
+  document.getElementById("barfill").style.width=pct+"%";
+  document.getElementById("bar").setAttribute("aria-valuenow",pct);
+  document.getElementById("mistake-box").value=S.mistakes||document.getElementById("mistake-box").value;
+}
+const left=Math.max(0,Math.ceil((END+864e5-now)/864e5));
+document.getElementById("t-days").textContent=left;
+document.getElementById("t-week").textContent=curWeek===0?"starts 21 Dec":curWeek+" of 17";
+
+weeks.addEventListener("change",e=>{
+  const t=e.target;
+  if(t.id.startsWith("c-")){const[,n,i]=t.id.split("-");S.done[`${n}-${i}`]=t.checked}
+  else if(t.id.startsWith("s-")){S.score[t.id.slice(2)]=t.value}
+  saved();paint();
+});
+weeks.addEventListener("input",e=>{if(e.target.id.startsWith("s-")){S.score[e.target.id.slice(2)]=e.target.value;saved()}});
+const mb=document.getElementById("mistake-box");
+mb.addEventListener("input",()=>{S.mistakes=mb.value;saved()});
+
+const SYL=[
+ {g:"Paper I (b) Surveying and Leveling",wk:"Week 7",t:[
+  "Linear measurements","survey methods and devices used","principle of leveling, simple, differential and profile leveling","Contouring and characteristics of contour lines","Land leveling and grading, earth work estimation"]},
+ {g:"Paper I (c) Soil and Water Conservation Engineering",wk:"Weeks 6 and 8",t:[
+  "Forms of precipitation","hydrologic cycle","Point rainfall analysis, frequency analysis, agricultural watershed and its management","water management in agri-horti-aquaculture system, mechanics of water and wind erosion","Rational method of prediction of peak runoff and its limitations","concept of unit hydrograph and instantaneous hydrograph","factors affecting erosion and runoff","water erosion control measures \u2013 contour cultivation, strip cropping, terracing, afforestation, pastures","Design of gully control structures \u2013 temporary and permanent","stream bank erosion","flood routing","flood amelioration by upstream soil water management","wind erosion control measures and sand dunes stabilization"]},
+ {g:"Paper I (e) Irrigation and Drainage Engineering",wk:"Weeks 1 to 3",t:[
+  "Water wealth and irrigation in India","Soil water plant relationship","Forms and occurrence of soil water","methods and devices for soil moisture measurement","water requirement of crops","irrigation scheduling","irrigation methods \u2013 their hydraulics and design flood, border, furrow, sprinkler and drip irrigation","concept of irrigation efficiencies","water conveyance and control","Design of canals, Lacey and Kennedy's theories","Drainage needs and its benefits","Darcy's Law, hydraulic conductivity, drainage coefficient","drainage methods, surface drainage (drainage of flat and sloping lands)","design of open ditches their alignment and construction","designs and layout of subsurface drains","depth and spacing of drains and drainage outlets","installation of drains and drainage wells","drainage of salt affected areas"]},
+ {g:"Paper I (f) Ground Water Hydrology and Tube well Engineering",wk:"Week 13",t:[
+  "Occurrence and movement of ground water","steady and transient flow into wells","well interference","well drilling","design of well assembly and gravel pack","installation of well screen","completion and development of wells"]},
+ {g:"Paper I (a) and (d)",wk:"Weeks 13 and 14",t:[],pending:"These two parts are on page 1 of the official syllabus, which I could not read. Send a photo of that page and I will add the exact lines here."},
+ {g:"Paper II: mechanics and thermodynamics",wk:"Week 12",t:[
+  "Force systems","movement of Inertia","free body diagram and equilibrium of forces","Thermodynamic properties, systems, gas laws, thermodynamic laws, cycle"]},
+ {g:"Paper II: farm power, energy, tractors and engines",wk:"Weeks 10 and 12",t:[
+  "Sources of farm power","Conventional and non-conventional energy sources","Renewable energy sources-solar and wind energy & its application","Baling of biomass and briquetting methods","Different R.E. devices- gasifiers & biogas plant","Classification of tractors & I.C. engines","engine systems, construction, components & I.C. engine fuels","Tractor systems & controls \u2013 study of transmission, hydraulic, steering systems, tractor power outlets, tractor chassis mechanics and design","Repair and maintenance of Engine & tractor"]},
+ {g:"Paper II: welding, shaping and milling",wk:"Week 14",t:[
+  "Knowledge of different types of welding, shaping and milling techniques and equipments"]},
+ {g:"Paper II: farm machinery",wk:"Weeks 4 and 5",t:[
+  "Objectives of farm mechanization, classification, principles and selection of farm machines","Primary and secondary tillage equipments","Force acting on tillage tools and draft measurement","Sowing, planting, transplanting equipments-their calibration and adjustments","Crop harvesting machinery","Weed Control and plant protection equipments :- Sprayers & dusters","Threshing machines and various types of threshers","Selection & management of farm machines for optimum performance","Principles of fruit harvesting tools & machines","Testing of Farm machines","Farm machines management"]},
+ {g:"Paper II: factory acts and standardisation",wk:"Week 14",t:[
+  "Factory acts, factory location and layout, production procedure, quality control and standardisation"]},
+ {g:"Paper II: food processing and size reduction",wk:"Week 11",t:[
+  "Importance of food processing and methods","study of different physical, rheological and thermal properties of foods & their importance in designing processing machines","PHT /Processing of cereals, pulses, oilseeds","Principal of size reduction: power requirement, (Rittinger's Kick's and Boud's equation), size reduction methods and machines","Theory of separation \u2013 different types of separators, mixing & material handling devices, design consideration, capacity & power requirements"]},
+ {g:"Paper II: grain drying, storage and cooling",wk:"Week 9",t:[
+  "Grain moisture and its measurement","Grain drying theory & methods","different types of grain dryers, drum dryers, freeze dryers, tray dryers, performance & methods","different types of spoilage and its causes","storage losses","moisture & temperature changes in storage of grain","cooling, refrigeration load calculations","Functional requirement of grain storage structure","grain pressure theories","Traditional storage structure, bag and bulk storage systems, design of silo","Controlled atmosphere & modified atmosphere storage for fruits and vegetables"]},
+ {g:"Paper II: heat transfer",wk:"Weeks 11 and 12",t:[
+  "Steady state heat transfer in conduction, convection and radiation","Estimation of heat transfer coefficients for flow on simple surface","Design of double pipe tubular and plate heat exchanger, effectiveness of heat exchangers"]},
+ {g:"Paper II: dairy equipment and food standards",wk:"Week 11",t:[
+  "Working principles of equipment for pasteurization, homogenization, sterilization, filling and packing of milk","design of double pipe and plate heat exchangers","Different methods of food preserved","proximate analysis of food products","Food dehydration & freezing","Food quality concept & control","Food laws & regulations","Food standards (BIS, AGMARK, PEA, FPO, CAC, GMP, HACCP& ISO series.)"]},
+ {g:"Paper II: machine design and farm structures",wk:"Week 14",t:[
+  "Meaning and phases of machine design, design considerations","Farm stead planning, farm roads, fences, and gates","BIS standards for dairy, poultry and other farm structures","design, construction and cost estimation of farm structures"]}
+];
+const sylEl=document.getElementById("syl-list");
+SYL.forEach((g,gi)=>{
+  const d=document.createElement("details");d.className="sg";if(gi===0)d.open=true;
+  d.innerHTML=`<summary><span>${g.g}<span class="wkhint">${g.wk}</span></span><small id="sc-${gi}"></small></summary>`+
+   (g.t.length?`<ul>${g.t.map((x,i)=>`<li><label><input type="checkbox" id="y-${gi}-${i}"><span>${x}</span></label></li>`).join("")}</ul>`:`<p class="pending">${g.pending}</p>`);
+  sylEl.appendChild(d);
+});
+function paintSyl(){
+  let a=0,b=0;
+  SYL.forEach((g,gi)=>{let k=0;g.t.forEach((x,i)=>{const c=document.getElementById(`y-${gi}-${i}`);c.checked=!!S.syl[`${gi}-${i}`];if(c.checked)k++});a+=k;b+=g.t.length;document.getElementById("sc-"+gi).textContent=g.t.length?`${k}/${g.t.length}`:"to add"});
+  document.getElementById("syl-total").textContent=`Ticked: ${a} of ${b}.`;
+}
+sylEl.addEventListener("change",e=>{const t=e.target;if(t.id.startsWith("y-")){const[,gi,i]=t.id.split("-");S.syl[`${gi}-${i}`]=t.checked;saved();paintSyl()}});
+
+function start(d){
+  if(d&&d.done)S=Object.assign(S,d);
+  paint();paintSyl();mb.value=S.mistakes||"";
+  const c=document.getElementById("w"+curWeek);
+  if(c&&curWeek>1)c.scrollIntoView({block:"start"});
+}
+hot&&hot.ready?hot.ready(start):start(null);
+</script>
+</body>
+</html>
