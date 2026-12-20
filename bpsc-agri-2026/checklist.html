@@ -61,4 +61,4 @@ boxes.forEach(function(b){b.checked=!!S[b.id];b.addEventListener('change',functi
 function setF(f,btn){filter=f;document.querySelectorAll('.bar button.f').forEach(function(x){x.classList.remove('on')});btn.classList.add('on');upd();}
 function resetAll(){if(confirm("Clear every tick on this page?")){S={};save();boxes.forEach(function(b){b.checked=false});upd();}}
 upd();
-</script></body></html>
+</script><script src="nav.js"></script></body></html>
